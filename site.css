@@ -130,3 +130,5 @@ p{margin:0 0 1em}
 .gnav{display:flex;gap:8px}
 .gnav button{width:48px;height:48px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
 .gnav button:hover{background:var(--ink);color:var(--bg)}
+.slide details{margin-top:8px}.slide summary{cursor:pointer;font-weight:700;color:var(--redink);min-height:32px;display:flex;align-items:center}
+.slide details p{margin:6px 0 0;font-size:14.5px}
