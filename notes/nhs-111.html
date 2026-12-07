@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My last NHS 111 shift</title>
+<meta name="claude:search" content="A short first-person blog post on a portfolio website, with photos, written by a science communication student about a visit or talk. Readers scroll a magazine-style article. Also known as a field note, blog entry or reflection.">
+<meta name="description" content="Two months as an NHS 111 Health Advisor taught me how to bring a frightened caller somewhere calmer.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="My last NHS 111 shift">
+<meta property="og:description" content="Two months as an NHS 111 Health Advisor taught me how to bring a frightened caller somewhere calmer.">
+<meta property="og:image" content="https://billyhallxyz.github.io/img/billy-lecture.jpg">
+<meta property="og:url" content="https://billyhallxyz.github.io/notes/nhs-111.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="prog" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main">
+  <a class="me" href="../index.html">Billy Hall</a>
+  <ul>
+    <li><a href="../index.html#writing">Writing</a></li>
+    <li><a href="../index.html#notes">Notes</a></li>
+    <li><a href="../index.html#film">Film</a></li>
+    <li><a href="../index.html#trips">Trips and talks</a></li>
+    <li><a href="../index.html#about">About</a></li>
+  </ul>
+</nav>
+<article class="band">
+  <div class="art">
+    <p class="kicker">Reflection</p>
+    <h1>My last NHS 111 shift</h1>
+    <p class="stand">Two months as an NHS 111 Health Advisor taught me how to bring a frightened caller somewhere calmer.</p>
+    <p class="by">By Billy Hall · 2026</p>
+    <div class="body">
+      <p>After two months as an NHS 111 Health Advisor, I've done my last shift.</p>
+      <p>It was a short placement but an unexpectedly formative one. I came in with a clinical background and left having learned something completely novel: how to take someone who is frightened, frustrated or angry and bring them somewhere calmer. Not through medical knowledge, because the pathway handles that. Just through how you speak, how you listen, and how you hold the space.</p>
+      <p>The Easter bank holiday weekend and the meningitis outbreak in Kent were the busiest periods. The phones didn't stop. What struck me most wasn't the volume but the variety of what people were calling about. Clinical need was often secondary to something else entirely: anxiety, loneliness and prescription mishaps!</p>
+      <p>The role gave me a particularly concerning insight into access to mental health support. One moment has stayed with me: someone finally summoning the courage to call, only to be asked to hang up and redial a different number. I feel this is a friction point worth talking about. That courage shouldn't have to be spent twice.</p>
+      <p>I'm grateful for the experience. It's shaped how I think about health communication in ways I'll carry into the MSc in Science Communication at Imperial College London this September.</p>
+    </div>
+    <p class="note">NHS 111 Health Advisor, IC24. First posted on <a href="https://www.linkedin.com/in/billy-hall-6706922b1/">LinkedIn</a>.</p>
+    <a class="btn" href="../index.html#lately">Back to Lately</a>
+  </div>
+</article>
+<footer class="band foot">
+  <div class="wrap">
+    <p><a href="../index.html">Billy Hall</a> · Science and health communication</p>
+    <p>Find me on <a href="https://www.linkedin.com/in/billy-hall-6706922b1/">LinkedIn</a></p>
+  </div>
+</footer>
+<script>
+{
+  const bar=document.querySelector('.prog');
+  const body=document.querySelector('.body');
+  const words=body?body.textContent.trim().split(/\s+/).length:0;
+  const rt=document.getElementById('rt'); if(rt&&words) rt.textContent=Math.max(1,Math.round(words/230))+' min read';
+  const upd=()=>{const h=document.documentElement;const max=h.scrollHeight-h.clientHeight;bar.style.transform=`scaleX(${max>0?Math.min(1,h.scrollTop/max):0})`;};
+  addEventListener('scroll',upd,{passive:true}); upd();
+}
+</script>
+</body>
+</html>

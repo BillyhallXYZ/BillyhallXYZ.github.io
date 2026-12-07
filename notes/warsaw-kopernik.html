@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asking a robot about AI in healthcare</title>
+<meta name="claude:search" content="A short first-person blog post on a portfolio website, with photos, written by a science communication student about a visit or talk. Readers scroll a magazine-style article. Also known as a field note, blog entry or reflection.">
+<meta name="description" content="Two posts from Centrum Nauki Kopernik in Warsaw: a conversation with Ameca, and a museum that makes you part of the research.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Asking a robot about AI in healthcare">
+<meta property="og:description" content="Two posts from Centrum Nauki Kopernik in Warsaw: a conversation with Ameca, and a museum that makes you part of the research.">
+<meta property="og:image" content="https://billyhallxyz.github.io/img/warsaw-entrance.jpg">
+<meta property="og:url" content="https://billyhallxyz.github.io/notes/warsaw-kopernik.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="prog" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main">
+  <a class="me" href="../index.html">Billy Hall</a>
+  <ul>
+    <li><a href="../index.html#writing">Writing</a></li>
+    <li><a href="../index.html#notes">Notes</a></li>
+    <li><a href="../index.html#film">Film</a></li>
+    <li><a href="../index.html#trips">Trips and talks</a></li>
+    <li><a href="../index.html#about">About</a></li>
+  </ul>
+</nav>
+<article class="band">
+  <div class="art">
+    <p class="kicker">Trip</p>
+    <h1>Asking a robot about AI in healthcare</h1>
+    <p class="stand">Two posts from Centrum Nauki Kopernik in Warsaw: a conversation with Ameca, and a museum that makes you part of the research.</p>
+    <p class="by">By Billy Hall · Warsaw, 2026</p>
+    <div class="body">
+      <p>Spent my birthday weekend in Warsaw. Ended up at Centrum Nauki Kopernik.</p>
+      <figure><img src="../img/warsaw-entrance.jpg" alt="The glass entrance of Centrum Nauki Kopernik with its name in large letters" width="1280" height="1280" loading="lazy"><figcaption class="cap">Centrum Nauki Kopernik, Warsaw</figcaption></figure>
+      <h2>A question for Ameca</h2>
+      <p>At Kopernik, I asked a humanoid robot a question I've spent the last two years researching: "How can AI be effectively integrated into healthcare?"</p>
+      <p>Ameca, a GPT-powered android and the museum's exhibition curator, answered the way most of us working in this space would. AI-powered chatbots assisting with triage, providing health information at scale. Huge potential. But human oversight is essential for this to be done safely. The same conclusion my dissertation reached. The same line every responsible voice in this field lands on.</p>
+      <p>What struck me wasn't the answer. It was the experience of asking it. I interact with AI systems every day, professionally, constantly. But this was the first time I'd asked a question out loud, to a face, and waited for a response from something looking back at me. Multiturn. Vocal. Eye contact.</p>
+      <p>It felt novel in a way I didn't expect. Which made me think about what that novelty means for healthcare communication specifically, where trust, presence and the feeling of being heard aren't soft factors. They're clinical ones. The answer was familiar. The format was something else entirely.</p>
+      <h2>Part of the science</h2>
+      <p>Nearly every exhibit had an interactive element: not gimmicky, but purposeful. The standout was the LivingLAB, a section where visitors contribute to real ongoing research. Studies on society, representation, group behaviour. You're not just walking through science, you're part of it.</p>
+      <div class="pics">
+        <img src="../img/warsaw-livinglab.jpg" alt="LivingLAB sign inviting visitors to take part in real scientific research" width="800" height="1066" loading="lazy">
+        <img src="../img/warsaw-microscope.jpg" alt="A visitor looking into a microscope at an exhibit table" width="800" height="1066" loading="lazy">
+      </div>
+      <p>It reminded me of the Natural History Museum's citizen science work, and of something I've been thinking about since writing on the Wellcome Collection: that museums which survive the digital age won't be the ones with the best displays. They'll be the ones that make you a participant rather than an audience.</p>
+      <figure><img src="../img/warsaw-pendulum.jpg" alt="A Foucault pendulum in the atrium of the science centre" width="800" height="1067" loading="lazy"><figcaption class="cap">The pendulum in the atrium</figcaption></figure>
+      <p>Kopernik felt like that. Worth a visit if you're ever in Warsaw.</p>
+    </div>
+    <p class="note">Two posts first shared on <a href="https://www.linkedin.com/in/billy-hall-6706922b1/">LinkedIn</a>.</p>
+    <a class="btn" href="../index.html#lately">Back to Lately</a>
+  </div>
+</article>
+<footer class="band foot">
+  <div class="wrap">
+    <p><a href="../index.html">Billy Hall</a> · Science and health communication</p>
+    <p>Find me on <a href="https://www.linkedin.com/in/billy-hall-6706922b1/">LinkedIn</a></p>
+  </div>
+</footer>
+<script>
+{
+  const bar=document.querySelector('.prog');
+  const body=document.querySelector('.body');
+  const words=body?body.textContent.trim().split(/\s+/).length:0;
+  const rt=document.getElementById('rt'); if(rt&&words) rt.textContent=Math.max(1,Math.round(words/230))+' min read';
+  const upd=()=>{const h=document.documentElement;const max=h.scrollHeight-h.clientHeight;bar.style.transform=`scaleX(${max>0?Math.min(1,h.scrollTop/max):0})`;};
+  addEventListener('scroll',upd,{passive:true}); upd();
+}
+</script>
+</body>
+</html>
