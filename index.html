@@ -135,7 +135,7 @@
 <section class="band blush" id="film" aria-labelledby="film-h">
   <div class="wrap split">
     <figure>
-      <span class="play" id="film-link"><img src="img/colorifix.jpg" alt="A scientist in a lab coat working at a bench in the Colorifix lab" width="1600" height="900" loading="lazy"><span class="pbtn"><i></i><span id="film-label">On Vimeo soon</span></span></span>
+      <a class="play" id="film-link" href="https://vimeo.com/1253377447"><img src="img/colorifix.jpg" alt="A scientist in a lab coat working at a bench in the Colorifix lab" width="1600" height="900" loading="lazy"><span class="pbtn"><i></i><span>Watch the film</span></span></a>
       <figcaption>From the film: the Colorifix lab</figcaption>
     </figure>
     <div>
@@ -227,9 +227,16 @@
   const words=['Health','AI','Media','Film','Radio','Patient education','China','Medicines','Interviews','Science on screen'];
   const run=document.querySelector('.ticker .run');
   if(run){const one=words.map(w=>`<span>${w}</span>`).join('');run.innerHTML=one+one;}
-  const VIMEO='';
   const fl=document.getElementById('film-link');
-  if(VIMEO&&fl){const a=document.createElement('a');a.className='play';a.href=VIMEO;a.innerHTML=fl.innerHTML;fl.replaceWith(a);a.querySelector('#film-label').textContent='Watch the film';}
+  if(fl){fl.addEventListener('click',e=>{
+    e.preventDefault();
+    const box=document.createElement('div');box.className='vid';
+    const f=document.createElement('iframe');
+    f.src='https://player.vimeo.com/video/1253377447?autoplay=1&dnt=1&title=0&byline=0&portrait=0';
+    f.title='Colorifix, a short documentary by Billy Hall';
+    f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;
+    box.appendChild(f);fl.replaceWith(box);
+  });}
   const btns=[...document.querySelectorAll('.chips button')];
   const cards=[...document.querySelectorAll('#cards .card')];
   btns.forEach(b=>b.addEventListener('click',()=>{
