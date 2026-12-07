@@ -191,21 +191,24 @@
   </div>
 </section>
 
-<section class="band blush" id="radio" aria-labelledby="radio-h">
-  <div class="wrap split">
-    <div>
-      <h2 id="radio-h">Radio and audio</h2>
-      <p style="margin-top:18px">At Imperial I'm learning to present and produce for radio and TV, in the studio and on location.</p>
-      <ul class="facts" style="margin-top:20px">
-        <li><b>Dec 2026</b><span>Recorded a documentary discussion in the Imperial radio studio</span></li>
-        <li><b>Oct 2026</b><span>Podcast, "Extracting the ocean": the horseshoe crabs whose blood keeps our medicines safe</span></li>
-        <li><b>Autumn 2026</b><span>Core practical: TV and radio presenting, studio and location</span></li>
-      </ul>
+<section class="band blush" id="lately" aria-labelledby="lately-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="lately-h">Lately</h2>
+      <div class="gnav"><button type="button" id="g-prev" aria-label="Previous photos">&larr;</button><button type="button" id="g-next" aria-label="Next photos">&rarr;</button></div>
     </div>
-    <figure>
-      <img src="img/radio-studio.jpg" alt="Students recording around a table of microphones in a radio studio" width="1200" height="900" loading="lazy">
-      <figcaption>In the Imperial radio studio, December 2026</figcaption>
-    </figure>
+    <div class="gallery" id="gallery" tabindex="0" aria-label="Photos of things I've been up to">
+      <figure class="slide"><img src="img/radio-group.jpg" alt="Billy and coursemates in festive jumpers and hats in the Imperial radio studio" width="1050" height="1400" loading="lazy"><figcaption><b>Imperial radio studio, December 2026</b>In the radio studio with my coursemates, talking through a documentary.</figcaption></figure>
+      <figure class="slide"><img src="img/tv-set.jpg" alt="The TV studio set, with an autocue in the foreground and two presenters on chairs" width="1400" height="934" loading="lazy"><figcaption><b>TV studio, November 2026</b>Our Core Practical studio interview on the ocean.</figcaption></figure>
+      <figure class="slide"><img src="img/tv-gallery.jpg" alt="The studio gallery: a vision mixer and monitors showing the camera feeds" width="1400" height="934" loading="lazy"><figcaption><b>In the gallery</b>Monitors, the mixer and the autocue script.</figcaption></figure>
+      <figure class="slide"><img src="img/tv-two-shot.jpg" alt="Two people in conversation on the studio set" width="1400" height="934" loading="lazy"><figcaption><b>The interview</b>A two-shot from the studio interview.</figcaption></figure>
+      <figure class="slide"><img src="img/shenzhen.jpg" alt="A group silhouetted against a panoramic screen of the Shenzhen skyline" width="1400" height="933" loading="lazy"><figcaption><b>Shenzhen, 2025</b>An exchange at CUHK-Shenzhen, in China’s tech city.</figcaption></figure>
+      <figure class="slide"><img src="img/health-ai-show.jpg" alt="Billy trying an eye-tracking device on an exhibition stand" width="900" height="1200" loading="lazy"><figcaption><b>Health + AI Tech Show, April 2026</b>Trying eye-tracking for ADHD triage.</figcaption></figure>
+      <figure class="slide"><img src="img/oot-herb-garret.jpg" alt="Herbs drying from the beams of the herb garret" width="1050" height="1400" loading="lazy"><figcaption><b>Old Operating Theatre, October 2026</b>The herb garret by London Bridge.</figcaption></figure>
+      <figure class="slide"><img src="img/murch.jpg" alt="Walter Murch with arms folded by a whiteboard" width="900" height="1200" loading="lazy"><figcaption><b>Walter Murch at Imperial, October 2026</b>The editor of Particle Fever, after I asked my question.</figcaption></figure>
+      <figure class="slide"><img src="img/rs-entrance.jpg" alt="The lit entrance of the Royal Society in the evening" width="1050" height="1400" loading="lazy"><figcaption><b>The Royal Society, November 2026</b>The Sci Comm Olympics.</figcaption></figure>
+      <figure class="slide"><img src="img/flanders-house.jpg" alt="The front of Flanders House on Cavendish Square" width="369" height="502" loading="lazy"><figcaption><b>Flanders House, September 2026</b>My first Science Communication Society event.</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -300,6 +303,11 @@
     f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;
     box.appendChild(f);fl.replaceWith(box);
   });}
+  const g=document.getElementById('gallery');
+  if(g){const step=d=>{const sl=g.querySelector('.slide');const w=sl?sl.getBoundingClientRect().width+16:300;g.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});};
+    document.getElementById('g-prev').addEventListener('click',()=>step(-1));
+    document.getElementById('g-next').addEventListener('click',()=>step(1));
+    g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});}
   const btns=[...document.querySelectorAll('.chips button')];
   const cards=[...document.querySelectorAll('#cards .card')];
   btns.forEach(b=>b.addEventListener('click',()=>{
