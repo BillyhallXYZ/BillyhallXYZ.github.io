@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billy Hall portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a science and health communicator, laid out like a weekly magazine with a bold red masthead and cover lines. Visitors browse essays, a short documentary, radio work, trips and talks, and an about section. Also known as a writer's portfolio, personal site or online CV.">
+<meta name="description" content="Billy Hall: science and health communicator. Writing, film and radio on health, AI and the media.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Billy Hall: science and health communication">
+<meta property="og:description" content="Writing, film and radio on health, AI and the media.">
+<meta property="og:image" content="https://billyhallxyz.github.io/img/billy-lecture.jpg">
+<meta property="og:url" content="https://billyhallxyz.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <a class="me" href="#top">Billy Hall</a>
+  <ul>
+    <li><a href="#writing">Writing</a></li>
+    <li><a href="#film">Film</a></li>
+    <li><a href="#radio">Radio</a></li>
+    <li><a href="#trips">Trips and talks</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="mast" id="top">
+  <div class="wrap">
+    <h1>Billy Hall</h1>
+    <p class="issue">Science and health communication<br>London, 2026</p>
+  </div>
+</header>
+
+<section class="cover" aria-label="In this issue">
+  <div class="wrap">
+    <figure>
+      <img src="img/billy-lecture.jpg" alt="Billy Hall listening in a lecture theatre at CUHK-Shenzhen" width="1600" height="1067">
+      <figcaption>At CUHK-Shenzhen, 2025</figcaption>
+    </figure>
+    <ol class="lines">
+      <li><a href="writing/who-owns-this-empire-business.html"><b>Jensen Huang as Walter White</b><span>What a Hong Kong magazine's Breaking Bad cover says about how we picture tech</span></a></li>
+      <li><a href="#dissertation"><b>Would you rather your doctor or ChatGPT?</b><span>93 people rated answers to patients' questions without knowing who wrote them</span></a></li>
+      <li><a href="#film"><b>Colorifix, on film</b><span>A short documentary on dyeing clothes with microbes</span></a></li>
+      <li><a href="#writing"><b>ADHD in the papers</b><span>How UK coverage moved from deficit to neutral</span></a></li>
+      <li><a href="#trips"><b>Shenzhen, AI and health</b><span>Notes from an exchange in China's tech city</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="run"></div></div>
+
+<section class="band">
+  <div class="wrap">
+    <p class="intro">I'm a science communicator working where health, AI and the media meet. I trained in medical sciences at UCL, worked on the NHS 111 phone line, and now study Science Communication at Imperial College London. I like interviews, fieldwork and film best, and I write about what I find.</p>
+  </div>
+</section>
+
+<section class="band blush" aria-labelledby="featured">
+  <div class="wrap lead">
+    <div class="pair">
+      <img src="img/breaking-bad-poster.jpg" alt="Breaking Bad final-season poster: Walter White in a yellow hazmat suit on a chair in a warehouse" width="600" height="900" loading="lazy">
+      <img src="img/economic-digest-2349.jpg" alt="Economic Digest cover: Jensen Huang in the same pose among crates of chips and cash" width="600" height="756" loading="lazy">
+    </div>
+    <div>
+      <p class="kicker">Featured essay</p>
+      <h2 id="featured">Who owns this empire business?</h2>
+      <p style="margin-top:14px">When Nvidia's chief executive stepped down in November, a Hong Kong business weekly put him on its cover as the drug kingpin from Breaking Bad. The joke is easy to get. What it says about how we picture technology, and the people behind it, is harder.</p>
+      <a class="btn" href="writing/who-owns-this-empire-business.html">Read the essay</a>
+      <p class="cap">Images: AMC (2012); Economic Digest, issue 2349 (2026). Shown for criticism and review.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="writing" aria-labelledby="writing-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="writing-h">Writing</h2>
+      <p>Essays on health, medicines and the media, reworked from university pieces for a general reader.</p>
+    </div>
+    <ul class="chips" aria-label="Filter writing">
+      <li><button type="button" id="f-all" data-f="all" aria-pressed="true">All</button></li>
+      <li><button type="button" id="f-media" data-f="media" aria-pressed="false">Media</button></li>
+      <li><button type="button" id="f-health" data-f="health" aria-pressed="false">Health and medicines</button></li>
+      <li><button type="button" id="f-ai" data-f="ai" aria-pressed="false">AI</button></li>
+    </ul>
+    <div class="grid" id="cards">
+      <article class="card" data-t="media ai">
+        <p class="meta">Media analysis · Imperial, 2026</p>
+        <h3><a href="writing/who-owns-this-empire-business.html">Jensen Huang as Walter White</a></h3>
+        <p>Reading a magazine cover that turns a tech founder into a drug lord, and why its critique stops at the man.</p>
+        <p class="tag"><a href="writing/who-owns-this-empire-business.html">Read it</a></p>
+      </article>
+      <article class="card" data-t="media health">
+        <p class="meta">Content analysis · Imperial, 2026</p>
+        <h3>From deficit to neutral: ADHD in the papers</h3>
+        <p>535 articles from The Guardian and The Observer, 2009–11 against 2024–26. Coverage became more neutral and more about adults, but not more celebratory.</p>
+        <p class="tag">Public version in progress</p>
+      </article>
+      <article class="card" data-t="media">
+        <p class="meta">Essay · Imperial, 2026</p>
+        <h3>Who should do science communication?</h3>
+        <p>Should it be left to professionals, or do scientists owe the public their own voice? An answer drawing on China's Science Popularisation Law.</p>
+        <p class="tag">Public version in progress</p>
+      </article>
+      <article class="card" id="dissertation" data-t="health ai">
+        <p class="meta">Research · UCL dissertation, 2025</p>
+        <h3>AI in patient education</h3>
+        <p>Answers to seven common patient questions about lung nodules, from doctors and from ChatGPT. Specialists rated the AI answers acceptable; in a blind survey of 93 people, ChatGPT's were preferred most often (38%), doctors' least (19%).</p>
+        <p class="tag">Public version in progress</p>
+      </article>
+      <article class="card" data-t="health">
+        <p class="meta">Essay · UCL, 2024</p>
+        <h3>Fentanyl's odyssey</h3>
+        <p>How a breakthrough painkiller became a global health calamity, from Paul Janssen's lab to the overdose crisis.</p>
+        <p class="tag">Public version in progress</p>
+      </article>
+      <article class="card" data-t="health">
+        <p class="meta">Essay · UCL, 2025</p>
+        <h3>Magic mushrooms on prescription</h3>
+        <p>In 2023 Australia became the first country to let psychiatrists prescribe psilocybin. Was the evidence ready, or did lobbying get there first?</p>
+        <p class="tag">Public version in progress</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band blush" id="film" aria-labelledby="film-h">
+  <div class="wrap split">
+    <figure>
+      <span class="play" id="film-link"><img src="img/colorifix.jpg" alt="A scientist in a lab coat working at a bench in the Colorifix lab" width="1600" height="900" loading="lazy"><span class="pbtn"><i></i><span id="film-label">On Vimeo soon</span></span></span>
+      <figcaption>From the film: the Colorifix lab</figcaption>
+    </figure>
+    <div>
+      <h2 id="film-h">Film</h2>
+      <h3 style="margin:18px 0 10px">Colorifix</h3>
+      <p class="meta" style="color:var(--mute);font-size:14px">Short documentary · STEM Film Academy, August 2025 · 4 min</p>
+      <p>Colorifix uses microbes to dye fabric, aiming to cut the water and chemicals that conventional dyeing needs. I filmed on site, interviewing the people in the lab and following the process from the bench to the factory floor.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="radio" aria-labelledby="radio-h">
+  <div class="wrap split">
+    <div>
+      <h2 id="radio-h">Radio and audio</h2>
+      <p style="margin-top:18px">At Imperial I'm learning to present and produce for radio and TV, in the studio and on location.</p>
+      <ul class="facts" style="margin-top:20px">
+        <li><b>Dec 2026</b><span>Recorded a documentary discussion in the Imperial radio studio</span></li>
+        <li><b>Oct 2026</b><span>Podcast, "Extracting the ocean": the horseshoe crabs whose blood keeps our medicines safe</span></li>
+        <li><b>Autumn 2026</b><span>Core practical: TV and radio presenting, studio and location</span></li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/radio-studio.jpg" alt="Students recording around a table of microphones in a radio studio" width="1200" height="900" loading="lazy">
+      <figcaption>In the Imperial radio studio, December 2026</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band blush" id="trips" aria-labelledby="trips-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="trips-h">Trips and talks</h2>
+      <p>Getting out to see how health, science and technology are done, and talked about, in other places.</p>
+    </div>
+    <div class="trips">
+      <article>
+        <figure><img src="img/shenzhen.jpg" alt="A group silhouetted against a huge panoramic screen of the Shenzhen skyline" width="1400" height="933" loading="lazy"></figure>
+        <h3>Shenzhen exchange</h3>
+        <p class="cap">CUHK-Shenzhen, 2025</p>
+        <p>Lectures on large language models and visits to AIRS, the Shenzhen Institute of Artificial Intelligence and Robotics for Society.</p>
+      </article>
+      <article>
+        <figure><img src="img/health-ai-show.jpg" alt="Billy trying an eye-tracking device on an exhibition stand" width="900" height="1200" loading="lazy"></figure>
+        <h3>Health + AI Tech Show</h3>
+        <p class="cap">London, April 2026</p>
+        <p>Talks and demos on AI in diagnosis and care, including eye-tracking for ADHD triage. 10 CPD credits.</p>
+      </article>
+      <article>
+        <figure><img src="img/royal-society.jpg" alt="A panel on stage at the Royal Society under a slide reading Science narratives and the public" width="1200" height="900" loading="lazy"></figure>
+        <h3>Science narratives and the public</h3>
+        <p class="cap">The Royal Society, November 2026</p>
+        <p>A day on how science gets told, including a talk on Jonathan Miller's BBC series The Body in Question.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about" aria-labelledby="about-h">
+  <div class="wrap split">
+    <div>
+      <h2 id="about-h">About</h2>
+      <p style="margin-top:18px">I'm interested in how tone, framing and delivery shape what people take from health information, and in what AI changes about that. My dissertation found that people say they trust doctors most, yet often prefer AI answers when they don't know who wrote them. That gap, between research and public understanding, is where I want to work.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Now</b><span>MSc Science Communication, Imperial College London (2026–27)</span></li>
+      <li><b>Before</b><span>BSc Applied Medical Sciences, UCL</span></li>
+      <li><b>Work</b><span>Health advisor on NHS 111; AI evaluation for medical content</span></li>
+      <li><b>Abroad</b><span>Exchange at CUHK-Shenzhen; learning Mandarin</span></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="band foot" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p style="margin-top:14px">For commissions, collaborations or a chat about health communication.</p>
+    </div>
+    <p style="align-self:end">Find me on LinkedIn<br><a class="big" href="https://www.linkedin.com/in/billy-hall-6706922b1/">Billy Hall</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  document.documentElement.classList.add('js');
+  const h=document.querySelector('.mast h1');
+  if(h){const t=h.textContent;h.setAttribute('aria-label',t);h.innerHTML=[...t].map((c,i)=>c===' '?' ':`<span class="ch" aria-hidden="true" style="--i:${i}">${c}</span>`).join('');}
+  const words=['Health','AI','Media','Film','Radio','Patient education','China','Medicines','Interviews','Science on screen'];
+  const run=document.querySelector('.ticker .run');
+  if(run){const one=words.map(w=>`<span>${w}</span>`).join('');run.innerHTML=one+one;}
+  const VIMEO='';
+  const fl=document.getElementById('film-link');
+  if(VIMEO&&fl){const a=document.createElement('a');a.className='play';a.href=VIMEO;a.innerHTML=fl.innerHTML;fl.replaceWith(a);a.querySelector('#film-label').textContent='Watch the film';}
+  const btns=[...document.querySelectorAll('.chips button')];
+  const cards=[...document.querySelectorAll('#cards .card')];
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    const f=b.dataset.f;
+    btns.forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
+    cards.forEach(c=>{c.hidden=!(f==='all'||(c.dataset.t||'').split(' ').includes(f));});
+  }));
+}
+</script>
+</body>
+</html>

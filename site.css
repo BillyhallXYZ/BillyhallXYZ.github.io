@@ -1,0 +1,121 @@
+/* VOICE personal portfolio, confident but clear: a working journalist's site, not a CV
+   IDEA a weekly magazine: the home page is a cover and contents page, each piece a feature
+   PICTURE Billy in a lecture hall under a huge red masthead, cover lines beside it
+   COLOUR paper white, ink #141414, masthead red #d4231c, blush #ffe1db fields; night #141212
+   TYPE Anton for masthead and headings, Inter for text, Source Serif 4 for article body
+   LAYOUT laptop: masthead band, photo two-thirds with cover lines in a column; phone: masthead, photo, lines */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141212);--ink:light-dark(#141414,#f3eeec);--mute:light-dark(#5d5653,#b9aeaa);--red:#d4231c;--redink:light-dark(#b81d17,#ff6a5f);--blush:light-dark(#ffe1db,#2a1c1a);--rule:light-dark(#e6dcd9,#3a302e)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:24px;letter-spacing:0}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);background:var(--bg)}
+.nav .me{font-family:Anton,Impact,sans-serif;font-size:22px;text-decoration:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0;display:inline-block}
+.nav ul a:hover,.nav ul a:focus-visible{color:var(--redink)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+.mast{background:var(--red);color:#fff;padding:clamp(18px,3vw,34px) max(5vw,16px) 0}
+.mast .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:8px 24px}
+.mast h1{font-size:clamp(76px,17vw,220px);line-height:.86;letter-spacing:-.02em;color:#fff}
+.mast .issue{font-weight:600;font-size:15px;text-align:right;padding-bottom:14px;line-height:1.4}
+.cover{background:var(--red);padding:0 max(5vw,16px) clamp(24px,3vw,40px)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:0;background:var(--bg)}
+.cover figure{margin:0;position:relative}
+.cover figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
+.cover figcaption{position:absolute;left:0;bottom:0;background:#141414;color:#fff;font-size:14px;padding:8px 12px}
+.lines{list-style:none;margin:0;padding:clamp(18px,2.4vw,32px);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.lines a{text-decoration:none;display:block}
+.lines b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(22px,2.2vw,28px);line-height:1.08}
+.lines span{display:block;color:var(--mute);font-size:15px;line-height:1.4;margin-top:4px}
+.lines a:hover b,.lines a:focus-visible b{color:var(--redink)}
+.intro{font-size:clamp(19px,2vw,23px);line-height:1.45;max-width:46ch;margin:0}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end;max-width:560px}
+.pair img{border:1px solid var(--rule)}
+.kicker{color:var(--redink);font-weight:700;font-size:15px;margin:0 0 10px}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;padding:13px 20px;min-height:44px;margin-top:8px}
+.btn:hover,.btn:focus-visible{background:var(--red);color:#fff}
+.blush{background:var(--blush)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 30px;margin-bottom:28px}
+.head p{max-width:52ch;color:var(--mute);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--rule);border:2px solid var(--rule)}
+.card{background:var(--bg);padding:22px 22px 18px;display:flex;flex-direction:column;gap:10px}
+.card .meta{font-size:14px;color:var(--mute);margin:0}
+.card p{margin:0}
+.card .tag{margin-top:auto;font-size:14px;font-weight:600;color:var(--redink);padding-top:8px}
+.split{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.split figure{margin:0}
+.split figcaption,.cap{font-size:14px;color:var(--mute);margin-top:8px}
+.trips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.trips figure{margin:0 0 14px}
+.trips img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.facts{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.facts li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.facts li b{font-weight:700}
+.foot{background:#141414;color:#f3eeec}
+.foot a{color:#fff}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.foot h2{color:#fff}
+@media(max-width:860px){.cover .wrap,.lead,.split{grid-template-columns:minmax(0,1fr)}.trips,.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.mast .wrap{grid-template-columns:minmax(0,1fr)}.mast .issue{text-align:left;padding-bottom:10px}.trips,.grid{grid-template-columns:minmax(0,1fr)}.facts li{grid-template-columns:minmax(0,1fr);gap:2px}}
+/* article page */
+.art{max-width:720px;margin:0 auto}
+.art h1{font-size:clamp(40px,6vw,64px);margin-bottom:18px}
+.art .stand{font-size:clamp(19px,2.2vw,22px);line-height:1.45;color:var(--mute);margin-bottom:22px}
+.art .by{font-size:15px;border-top:2px solid var(--ink);padding-top:10px;margin-bottom:32px}
+.body{font:18px/1.7 "Source Serif 4",Georgia,serif}
+.body h2{font-size:28px;margin:1.6em 0 .5em;letter-spacing:0}
+.body figure{margin:28px 0}
+.note{font-size:15px;color:var(--mute);border-top:1px solid var(--rule);padding-top:14px;margin-top:36px}
+.note li{margin-bottom:6px}
+@media(prefers-reduced-motion:no-preference){.lines li,.card{transition:transform .2s}.card:hover{transform:translateY(-3px)}}
+/* motion and interaction: one load reveal, a news ticker, considered hovers; all off under reduced motion */
+.mast h1 .ch{display:inline-block}
+.ticker{background:#141414;color:#fff;overflow:hidden;white-space:nowrap;border-top:3px solid var(--red)}
+.ticker .run{display:inline-flex;gap:0;padding:12px 0;font-family:Anton,Impact,sans-serif;font-size:20px;letter-spacing:.01em}
+.ticker .run span{padding:0 22px;position:relative}
+.ticker .run span::after{content:"";position:absolute;right:-4px;top:50%;width:8px;height:8px;margin-top:-4px;background:var(--red);border-radius:50%}
+.lines a b{background:linear-gradient(var(--red),var(--red)) 0 100%/0 3px no-repeat;transition:background-size .35s ease,color .2s;display:inline}
+.lines a:hover b,.lines a:focus-visible b{background-size:100% 3px}
+.lines a span{margin-top:6px}
+.cover figure{overflow:hidden}
+.trips figure,.split figure{overflow:hidden}
+.trips img,.split figure img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.trips article:hover img,.split figure:hover img{transform:scale(1.04)}
+.play{position:relative;display:block;line-height:0}
+.play::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.55));z-index:1}
+.play .pbtn{position:absolute;z-index:2;left:20px;bottom:20px;display:flex;align-items:center;gap:12px;color:#fff;font-weight:700}
+.play .pbtn i{width:64px;height:64px;border-radius:50%;background:var(--red);display:grid;place-items:center;transition:transform .25s}
+.play .pbtn i::after{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.play:hover .pbtn i,.play:focus-visible .pbtn i{transform:scale(1.1)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.chips button{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chips button:hover{border-color:var(--red)}
+.card[hidden]{display:none}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{color:var(--redink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.prog{position:fixed;left:0;top:0;height:4px;width:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0);z-index:9}
+.body>p:first-of-type::first-letter{font-family:Anton,Impact,sans-serif;float:left;font-size:4.2em;line-height:.85;padding:6px 10px 0 0;color:var(--redink)}
+.foot .big{font-size:clamp(28px,4vw,44px);font-family:Anton,Impact,sans-serif;text-decoration:none;display:inline-block;margin-top:6px}
+.foot .big:hover{color:var(--red)}
+@media(prefers-reduced-motion:no-preference){
+.js .mast h1 .ch{animation:rise .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*45ms)}
+@keyframes rise{from{transform:translateY(60%);opacity:0}to{transform:none;opacity:1}}
+.cover figure img{animation:settle 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes settle{from{transform:scale(1.08)}to{transform:none}}
+.ticker .run{animation:crawl 38s linear infinite}
+.ticker:hover .run{animation-play-state:paused}
+@keyframes crawl{to{transform:translateX(-50%)}}
+}
