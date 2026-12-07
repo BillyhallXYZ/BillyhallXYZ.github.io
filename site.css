@@ -128,7 +128,7 @@ p{margin:0 0 1em}
 .mails a{font-weight:700;font-size:clamp(16px,1.8vw,20px);overflow-wrap:anywhere}
 .mails a:hover{color:var(--red)}
 .pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:28px 0}
-.pics img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pics img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 25%}
 .car{position:relative;display:grid;background:var(--bg);border:2px solid var(--ink)}
 .cs{grid-area:1/1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);height:clamp(300px,34vw,430px);text-decoration:none;color:inherit;opacity:0;visibility:hidden;transition:opacity .6s ease,visibility 0s .6s}
 .cs.on{opacity:1;visibility:visible;transition:opacity .6s ease}
@@ -147,3 +147,4 @@ p{margin:0 0 1em}
 .dots button[aria-current]::after{background:var(--red)}
 @media(max-width:700px){.cs{grid-template-columns:minmax(0,1fr);grid-template-rows:240px auto;height:auto}.ct{padding:18px 18px 76px}.cctl{left:18px;right:18px;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){.cs,.cs.on{transition:none}}
+.me-pic{margin:24px 0 0;max-width:340px}.me-pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
