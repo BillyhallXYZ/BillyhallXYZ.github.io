@@ -132,3 +132,8 @@ p{margin:0 0 1em}
 .gnav button:hover{background:var(--ink);color:var(--bg)}
 .slide details{margin-top:8px}.slide summary{cursor:pointer;font-weight:700;color:var(--redink);min-height:32px;display:flex;align-items:center}
 .slide details p{margin:6px 0 0;font-size:14.5px}
+.mails{list-style:none;margin:0;padding:0;align-self:end;display:grid;gap:10px}
+.mails li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;align-items:baseline}
+.mails span{color:#b9aeaa;font-size:14px}
+.mails a{font-weight:700;font-size:clamp(16px,1.8vw,20px);overflow-wrap:anywhere}
+.mails a:hover{color:var(--red)}

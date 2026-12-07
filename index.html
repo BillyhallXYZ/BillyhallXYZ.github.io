@@ -268,7 +268,7 @@
     </div>
     <ul class="facts">
       <li><b>Now</b><span>MSc Science Communication, Imperial College London (2026–27)</span></li>
-      <li><b>Before</b><span>BSc Applied Medical Sciences, UCL</span></li>
+      <li><b>Before</b><span>BSc Applied Medical Sciences, UCL (First Class Honours, 2025)</span></li>
       <li><b>Work</b><span>Health advisor on NHS 111; AI evaluation for medical content</span></li>
       <li><b>Abroad</b><span>Exchange at CUHK-Shenzhen; learning Mandarin</span></li>
     </ul>
@@ -281,7 +281,12 @@
       <h2>Get in touch</h2>
       <p style="margin-top:14px">For commissions, collaborations or a chat about health communication.</p>
     </div>
-    <p style="align-self:end">Find me on LinkedIn<br><a class="big" href="https://www.linkedin.com/in/billy-hall-6706922b1/">Billy Hall</a></p>
+    <ul class="mails">
+      <li><span>Email</span><a class="em" data-u="billyclay04" data-d="gmail.com">billyclay04 [at] gmail.com</a></li>
+      <li><span>Imperial</span><a class="em" data-u="billy.hall26" data-d="imperial.ac.uk">billy.hall26 [at] imperial.ac.uk</a></li>
+      <li><span>UCL alumni</span><a class="em" data-u="billy.hall.22" data-d="alumni.ucl.ac.uk">billy.hall.22 [at] alumni.ucl.ac.uk</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/billy-hall-6706922b1/">Billy Hall</a></li>
+    </ul>
   </div>
 </footer>
 
@@ -293,6 +298,7 @@
   const words=['Health','AI','Media','Film','Radio','Patient education','China','Medicines','Interviews','Science on screen'];
   const run=document.querySelector('.ticker .run');
   if(run){const one=words.map(w=>`<span>${w}</span>`).join('');run.innerHTML=one+one;}
+  document.querySelectorAll('a.em').forEach(a=>{const m=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+m;a.textContent=m;});
   const fl=document.getElementById('film-link');
   if(fl){fl.addEventListener('click',e=>{
     e.preventDefault();
