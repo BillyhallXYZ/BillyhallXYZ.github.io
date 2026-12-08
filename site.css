@@ -358,3 +358,12 @@ a.book-a:hover .book-in b,a.book-a:focus-visible .book-in b{color:var(--redink)}
 .cv-fent.cv-img .cv-in,.cv-psy.cv-img .cv-in{background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.15) 30%,rgba(10,8,30,.55) 55%,rgba(10,8,30,.9))}
 .cv-fent.cv-img .cv-in,.cv-psy.cv-img .cv-in{justify-content:flex-end;gap:10px}
 .cv-fent.cv-img .cv-in i,.cv-psy.cv-img .cv-in i{margin-bottom:auto}
+
+/* cover title placement: keep faces and graphics clear */
+.cv-psy.cv-img .cv-in{justify-content:flex-start;background:linear-gradient(180deg,rgba(10,8,30,.85),rgba(10,8,30,.55) 32%,rgba(10,8,30,0) 55%)}
+.cv-psy.cv-img .cv-in i{margin-bottom:0}.cv-psy.cv-img .cv-in em{margin-top:auto}
+.cv-ssc.cv-img .cv-in{justify-content:flex-start;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 22%,rgba(0,0,0,0) 55%,rgba(0,0,0,.85))}
+.cv-ssc.cv-img .cv-in b{margin-top:auto}
+.cv-ssc.cv-img img{object-position:30% 20%!important}
+.cv-news .cv-in i{right:24px;line-height:1.3}
+.cv-psy.cv-img .cv-in em{color:#2a1450;opacity:1}
