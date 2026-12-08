@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" role="img" aria-labelledby="ncT ncD">
+<title id="ncT">A newspaper clipping</title>
+<desc id="ncD">A stylised newspaper cutting, slightly tilted, with the headline "Government drug adviser David Nutt sacked" above a dateline reading "Friday 30 October 2009" and columns of grey placeholder lines, with a credit beneath reading "Headline: The Guardian, 30 October 2009".</desc>
+<g transform="rotate(-1.6 310 150)">
+  <rect x="34" y="22" width="552" height="232" fill="#faf7f0" stroke="#d9d2c4" stroke-width="2"/>
+  <rect x="34" y="22" width="552" height="232" fill="none" stroke="#000" stroke-opacity=".06" stroke-width="8"/>
+  <text x="58" y="56" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="2.5" fill="#8a8172">NEWS</text>
+  <line x1="58" y1="66" x2="562" y2="66" stroke="#2b2620" stroke-width="2"/>
+  <text x="58" y="106" font-family="Source Serif 4,Georgia,serif" font-size="30" font-weight="700" fill="#1b1512">Government drug adviser</text>
+  <text x="58" y="142" font-family="Source Serif 4,Georgia,serif" font-size="30" font-weight="700" fill="#1b1512">David Nutt sacked</text>
+  <text x="58" y="168" font-family="Source Serif 4,Georgia,serif" font-size="14" font-style="italic" fill="#6b6360">Friday 30 October 2009</text>
+  <g stroke="#bdb5a6" stroke-width="5" stroke-linecap="round">
+    <path d="M58,192 h150"/><path d="M58,206 h150"/><path d="M58,220 h132"/><path d="M58,234 h150"/>
+    <path d="M234,192 h150"/><path d="M234,206 h138"/><path d="M234,220 h150"/><path d="M234,234 h104"/>
+    <path d="M410,192 h152"/><path d="M410,206 h152"/><path d="M410,220 h120"/><path d="M410,234 h152"/>
+  </g>
+</g>
+<text x="34" y="284" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#6b6360">Headline as reported by The Guardian, 30 October 2009. Clipping drawn for this page.</text>
+</svg>
