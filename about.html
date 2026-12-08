@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Billy Hall</title>
+<meta name="description" content="About Billy Hall, science and health communicator.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About · Billy Hall">
+<meta property="og:description" content="About Billy Hall, science and health communicator.">
+<meta property="og:image" content="https://billyhallxyz.github.io/img/billy-lecture.jpg">
+<meta property="og:url" content="https://billyhallxyz.github.io/about.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <a class="me" href="index.html">Billy Hall</a>
+  <ul>
+    <li><a href="writing.html">Writing</a></li>
+    <li><a href="film.html">Film</a></li>
+    <li><a href="notes.html">Notes and talks</a></li>
+    <li><a href="about.html" aria-current="page">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="band about-page" id="about" aria-labelledby="about-h">
+  <div class="wrap split">
+    <div>
+      <h1 id="about-h">About</h1>
+      <p style="margin-top:18px">I'm interested in how tone, framing and delivery shape what people take from health information, and in what AI changes about that. My dissertation found that people say they trust doctors most, yet often prefer AI answers when they don't know who wrote them. That gap, between research and public understanding, is where I want to work.</p>
+      <p>I studied Applied Medical Sciences at UCL, then spent a summer at CUHK-Shenzhen, where I sat in on large language model lectures and started learning Mandarin. Alongside study I've worked as a health advisor on NHS 111.</p>
+      <p>On the MSc at Imperial I've moved from writing into making: a documentary on Colorifix, radio, a TV studio interview. I'd rather be out interviewing people and telling the story than only writing it up. I'd like to end up somewhere between research, media and public debate on global health, ideally in a health communications agency that works with international clients. The person I'd most like to be is Dr Jonathan Miller, who presented <i>The Body in Question</i> on the BBC.</p>
+      <figure class="me-pic"><img src="img/billy-shenzhen-park.jpg" alt="Billy in sunglasses leaning on a red railing above a park in Shenzhen" width="933" height="1400" loading="lazy"><figcaption class="cap">Shenzhen, June 2025</figcaption></figure>
+    </div>
+    <ul class="facts">
+      <li><b>Now</b><span>MSc Science Communication, Imperial College London (2026–27)</span></li>
+      <li><b>Before</b><span>BSc Applied Medical Sciences, UCL (First Class Honours, 2025)</span></li>
+      <li><b>Work</b><span>Health advisor on NHS 111; AI evaluation work</span></li>
+      <li><b>Abroad</b><span>Exchange at CUHK-Shenzhen; learning Mandarin</span></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="band foot" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p style="margin-top:14px">For commissions, collaborations or a chat about health communication.</p>
+    </div>
+    <ul class="mails">
+      <li><span>Email</span><a class="em" data-u="billyclay04" data-d="gmail.com">billyclay04 [at] gmail.com</a></li>
+      <li><span>Imperial</span><a class="em" data-u="billy.hall26" data-d="imperial.ac.uk">billy.hall26 [at] imperial.ac.uk</a></li>
+      <li><span>UCL alumni</span><a class="em" data-u="billy.hall.22" data-d="alumni.ucl.ac.uk">billy.hall.22 [at] alumni.ucl.ac.uk</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/billy-hall-6706922b1/">Billy Hall</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+{
+  document.querySelectorAll('a.em').forEach(a=>{const m=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+m;a.textContent=m;});
+}
+</script>
+</body>
+</html>

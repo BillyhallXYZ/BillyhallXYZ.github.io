@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Film · Billy Hall</title>
+<meta name="description" content="Colorifix, a short documentary by Billy Hall, plus travel and early films.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Film · Billy Hall">
+<meta property="og:description" content="Colorifix, a short documentary by Billy Hall, plus travel and early films.">
+<meta property="og:image" content="https://billyhallxyz.github.io/img/billy-lecture.jpg">
+<meta property="og:url" content="https://billyhallxyz.github.io/film.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <a class="me" href="index.html">Billy Hall</a>
+  <ul>
+    <li><a href="writing.html">Writing</a></li>
+    <li><a href="film.html" aria-current="page">Film</a></li>
+    <li><a href="notes.html">Notes and talks</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="band page-head">
+  <div class="wrap">
+    <h1>Film</h1>
+    <p>A short documentary from the STEM Film Academy, a travel film from China, and where it started.</p>
+  </div>
+</header>
+
+<section class="band" id="colorifix" aria-labelledby="film-h">
+  <div class="wrap split">
+    <figure>
+      <a class="play" id="film-link" href="https://vimeo.com/1253377447"><img src="img/colorifix.jpg" alt="A scientist in a lab coat working at a bench in the Colorifix lab" width="1600" height="900" loading="lazy"><span class="pbtn"><i></i><span>Watch the film</span></span></a>
+      <figcaption>From the film: the Colorifix lab</figcaption>
+    </figure>
+    <div>
+      <h2 id="film-h">Colorifix</h2>
+      <p class="meta" style="color:var(--mute);font-size:14px">Short documentary · STEM Film Academy, Eye Film · August 2025 · 4 min</p>
+      <p>I made this film at the STEM Film Academy, a week-long documentary workshop run by <a href="https://www.eyefilm.co.uk/stem-film-academy-2025/">Eye Film</a> at Norwich Research Park in August 2025. Working in a small team with professional filmmakers, we were paired with one of the park's companies, and ours was Colorifix.</p>
+      <p>We had one afternoon inside Colorifix, a biotechnology company using microorganisms to replace toxic dyes in the fashion industry. We filmed in their lab, interviewing print technician Deba and following the process at the bench. This is the mini-documentary we produced, which premiered at a local Norwich cinema.</p>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:clamp(32px,4vw,56px)">
+    <h3 style="margin-bottom:6px">Where it started: GCSE photography</h3>
+    <p class="cap" style="margin:0 0 18px">Two short films I made for GCSE Photography, both shot in Norwich.</p>
+    <div class="trips two">
+      <figure style="margin:0"><div class="vid"><iframe src="https://player.vimeo.com/video/1253381716?h=d87bbff234&dnt=1&title=0&byline=0&portrait=0" title="Norwich Drone shots, a GCSE Photography piece by Billy Hall" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption class="cap">Norwich drone shots · 1 min 32 s</figcaption></figure>
+      <figure style="margin:0"><div class="vid"><iframe src="https://player.vimeo.com/video/1253382013?dnt=1&title=0&byline=0&portrait=0" title="Norwich Lake short, a GCSE Photography piece by Billy Hall" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption class="cap">Norwich lake short</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band blush" aria-label="Chengdu and Chongqing">
+  <div class="wrap">
+    <div class="split" style="align-items:center">
+      <div class="vid"><iframe src="https://player.vimeo.com/video/1253382523?dnt=1&title=0&byline=0&portrait=0" title="Chengdu and Chongqing, a short travel film by Billy Hall" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+      <div>
+        <h3>Chengdu and Chongqing</h3>
+        <p class="cap">Short film · China · 1 min</p>
+        <p>Where warmth extends from food across to the people.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p style="margin-top:14px">For commissions, collaborations or a chat about health communication.</p>
+    </div>
+    <ul class="mails">
+      <li><span>Email</span><a class="em" data-u="billyclay04" data-d="gmail.com">billyclay04 [at] gmail.com</a></li>
+      <li><span>Imperial</span><a class="em" data-u="billy.hall26" data-d="imperial.ac.uk">billy.hall26 [at] imperial.ac.uk</a></li>
+      <li><span>UCL alumni</span><a class="em" data-u="billy.hall.22" data-d="alumni.ucl.ac.uk">billy.hall.22 [at] alumni.ucl.ac.uk</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/billy-hall-6706922b1/">Billy Hall</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+{
+  document.querySelectorAll('a.em').forEach(a=>{const m=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+m;a.textContent=m;});
+  const fl=document.getElementById('film-link');
+  if(fl){fl.addEventListener('click',e=>{
+    e.preventDefault();
+    const box=document.createElement('div');box.className='vid';
+    const f=document.createElement('iframe');
+    f.src='https://player.vimeo.com/video/1253377447?autoplay=1&dnt=1&title=0&byline=0&portrait=0';
+    f.title='Colorifix, a short documentary by Billy Hall';
+    f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;
+    box.appendChild(f);fl.replaceWith(box);
+  });}
+}
+</script>
+</body>
+</html>
