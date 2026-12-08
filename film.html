@@ -39,7 +39,7 @@
 <section class="band" id="colorifix" aria-labelledby="film-h">
   <div class="wrap split">
     <figure>
-      <a class="play" id="film-link" href="https://vimeo.com/1253377447"><img src="img/colorifix.jpg" alt="A scientist in a lab coat working at a bench in the Colorifix lab" width="1600" height="900" loading="lazy"><span class="pbtn"><i></i><span>Watch the film</span></span></a>
+      <a class="play" id="film-link" href="https://vimeo.com/1253377447" aria-label="Play the Colorifix film"><img src="img/colorifix.jpg" alt="A scientist in a lab coat working at a bench in the Colorifix lab" width="1600" height="900" loading="lazy"><span class="pbtn"><i></i><span>Watch the film</span></span></a>
       <figcaption>From the film: the Colorifix lab</figcaption>
     </figure>
     <div>
@@ -47,14 +47,6 @@
       <p class="meta" style="color:var(--mute);font-size:14px">Short documentary · STEM Film Academy, Eye Film · August 2025 · 4 min</p>
       <p>I made this film at the STEM Film Academy, a week-long documentary workshop run by <a href="https://www.eyefilm.co.uk/stem-film-academy-2025/">Eye Film</a> at Norwich Research Park in August 2025. Working in a small team with professional filmmakers, we were paired with one of the park's companies, and ours was Colorifix.</p>
       <p>We had one afternoon inside Colorifix, a biotechnology company using microorganisms to replace toxic dyes in the fashion industry. We filmed in their lab, interviewing print technician Deba and following the process at the bench. This is the mini-documentary we produced, which premiered at a local Norwich cinema.</p>
-    </div>
-  </div>
-  <div class="wrap" style="margin-top:clamp(32px,4vw,56px)">
-    <h3 style="margin-bottom:6px">Where it started: GCSE photography</h3>
-    <p class="cap" style="margin:0 0 18px">Two short films I made for GCSE Photography, both shot in Norwich.</p>
-    <div class="trips two">
-      <figure style="margin:0"><div class="vid"><iframe src="https://player.vimeo.com/video/1253381716?h=d87bbff234&dnt=1&title=0&byline=0&portrait=0" title="Norwich Drone shots, a GCSE Photography piece by Billy Hall" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption class="cap">Norwich drone shots · 1 min 32 s</figcaption></figure>
-      <figure style="margin:0"><div class="vid"><iframe src="https://player.vimeo.com/video/1253382013?dnt=1&title=0&byline=0&portrait=0" title="Norwich Lake short, a GCSE Photography piece by Billy Hall" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption class="cap">Norwich lake short</figcaption></figure>
     </div>
   </div>
 </section>
@@ -68,6 +60,17 @@
         <p class="cap">Short film · China · 1 min</p>
         <p>Where warmth extends from food across to the people.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="start-h">
+  <div class="wrap">
+    <h2 id="start-h" style="margin-bottom:10px">Where it started</h2>
+    <p style="max-width:60ch">I've been filming and editing since I was 13, making YouTube videos of my kayaking competitions and skits in my hometown of Norwich. These two short films are from GCSE Photography, both shot in Norwich.</p>
+    <div class="trips two">
+      <figure style="margin:0"><div class="vid"><iframe src="https://player.vimeo.com/video/1253381716?h=d87bbff234&dnt=1&title=0&byline=0&portrait=0" title="Norwich Drone shots, a GCSE Photography piece by Billy Hall" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption class="cap">Norwich drone shots · 1 min 32 s</figcaption></figure>
+      <figure style="margin:0"><div class="vid"><iframe src="https://player.vimeo.com/video/1253382013?dnt=1&title=0&byline=0&portrait=0" title="Norwich Lake short, a GCSE Photography piece by Billy Hall" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption class="cap">Norwich lake short</figcaption></figure>
     </div>
   </div>
 </section>
@@ -99,6 +102,7 @@
     f.title='Colorifix, a short documentary by Billy Hall';
     f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;
     box.appendChild(f);fl.replaceWith(box);
+    const alt=document.createElement('p');alt.className='cap';alt.innerHTML='Not playing? <a href="https://vimeo.com/1253377447" target="_blank" rel="noopener">Watch it on Vimeo &#8599;</a>';box.after(alt);
   });}
 }
 </script>
