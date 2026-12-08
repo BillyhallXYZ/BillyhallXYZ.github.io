@@ -154,3 +154,8 @@ p{margin:0 0 1em}
 .refs li{padding-left:1.6em;text-indent:-1.6em;margin-bottom:8px;overflow-wrap:anywhere}
 .refs a{color:var(--redink);font-weight:600}
 .refs p{color:var(--mute);margin-top:10px}
+
+.hero-fig{margin:0 0 22px;max-width:100%}
+.hero-fig img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.hero-fig.small{max-width:300px}
+.hero-fig figcaption{font-size:14px;line-height:1.4;color:var(--mute);margin-top:8px}
