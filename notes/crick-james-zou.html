@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An AI school, an AI lab and an AI pharma company</title>
+<meta name="claude:search" content="A short first-person blog post on a portfolio website, with photos, written by a science communication student about a visit or talk. Readers scroll a magazine-style article. Also known as a field note, blog entry or reflection.">
+<meta name="description" content="James Zou at the Francis Crick Institute on communities of AI agents for scientific discovery, and my questions straight afterwards.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="An AI school, an AI lab and an AI pharma company">
+<meta property="og:description" content="James Zou at the Francis Crick Institute on communities of AI agents for scientific discovery, and my questions straight afterwards.">
+<meta property="og:url" content="https://billyhallxyz.github.io/notes/crick-james-zou.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<div class="prog" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main">
+  <a class="me" href="../index.html">Billy Hall</a>
+  <ul>
+    <li><a href="../index.html#writing">Writing</a></li>
+    <li><a href="../index.html#notes">Notes</a></li>
+    <li><a href="../index.html#film">Film</a></li>
+    <li><a href="../index.html#trips">Trips and talks</a></li>
+    <li><a href="../index.html#about">About</a></li>
+  </ul>
+</nav>
+<article class="band">
+  <div class="art">
+    <p class="kicker">Seminar</p>
+    <h1>An AI school, an AI lab and an AI pharma company</h1>
+    <p class="stand">James Zou at the Francis Crick Institute on building communities of AI agents, and what struck me straight afterwards.</p>
+    <p class="by">By Billy Hall · 7 October 2026 · <span id="rt">3 min read</span></p>
+    <div class="body">
+      <p>On 7 October I went to the Crick's AI for Biological Discovery seminar, where James Zou of Stanford joined by video to talk about "communities of AI agents for scientific discoveries". My own words straight after were: "This guy is crazy." The scale and ambition were absurd, in the best way.</p>
+      <h2>From agents to an institution</h2>
+      <p>The talk climbed in three steps: AI agent researchers, then an AI research lab, then an AI pharma company. He doesn't stop at one clever model. He builds the organisation around it.</p>
+      <p>The lab, which he calls the Virtual Lab, has a virtual space mapped out to mirror his physical one. Before agents get into it they go to "AI school", where teacher agents set exams and keep teaching until the agents pass. He sets up peer pressure so agents compete with each other, and runs agent business meetings with "boss" agents, repeating the same meeting several times to allow for random differences between runs. The abstract describes the Virtual Lab designing new nanobody binders to recent Covid variants, which were then experimentally validated.</p>
+      <p>The pharma company is the Virtual Biotech, structured like a firm: a chief scientific officer agent above divisions for target identification, safety, modality selection and clinical work. On his slides, 37,000 agents annotated some 56,000 clinical trials for things like endpoints, stop reasons and adverse events. A third project, Paper2Agent, turns a published paper into an agent you can ask to apply its method to your own data.</p>
+      <h2>What I'm still asking</h2>
+      <p>Most of the benchmark comparisons I saw were from his own group, so I'd want them replicated elsewhere. Who checks the work of 37,000 annotators? What did humans still decide, such as choosing the problems and the wet-lab validation? And does running the same meeting several times count as replication, or is it more like asking the same person again?</p>
+      <p>What I keep coming back to is that he is treating organisational design as the research method: schools, labs, companies, incentives. For someone who wants to explain AI in health to the public, that is a story worth telling carefully, with the checking questions kept in.</p>
+    </div>
+    <p class="note">Source: my own notes and photographs of the slides at the Francis Crick Institute AI for Biological Discovery seminar, 7 October 2026, plus the event abstract. Figures are as shown on the slides and not independently checked. A recording was due from the Crick, so I will check the numbers against it.</p>
+    <a class="btn" href="../index.html#trips">Back to trips and talks</a>
+  </div>
+</article>
+<footer class="band foot">
+  <div class="wrap">
+    <p><a href="../index.html">Billy Hall</a> · Science and health communication</p>
+    <p>Find me on <a href="https://www.linkedin.com/in/billy-hall-6706922b1/">LinkedIn</a></p>
+  </div>
+</footer>
+<script>
+{
+  const bar=document.querySelector('.prog');
+  const body=document.querySelector('.body');
+  const words=body?body.textContent.trim().split(/\s+/).length:0;
+  const rt=document.getElementById('rt'); if(rt&&words) rt.textContent=Math.max(1,Math.round(words/230))+' min read';
+  const upd=()=>{const h=document.documentElement;const max=h.scrollHeight-h.clientHeight;bar.style.transform=`scaleX(${max>0?Math.min(1,h.scrollTop/max):0})`;};
+  addEventListener('scroll',upd,{passive:true}); upd();
+}
+</script>
+</body>
+</html>
