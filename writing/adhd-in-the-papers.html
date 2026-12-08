@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From deficit to neutral: ADHD in the papers</title>
+<meta name="claude:search" content="An essay page on a portfolio website reporting a content analysis of how two British newspapers wrote about ADHD in 2009 to 2011 and 2024 to 2026, with bar charts. Also known as a media study, newspaper analysis or research write-up.">
+<meta name="description" content="Is ADHD now a superpower? A content analysis of 535 Guardian and Observer articles, 2009–11 against 2024–26. By Billy Hall.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="From deficit to neutral: ADHD in the papers">
+<meta property="og:description" content="535 Guardian and Observer articles, 15 years apart. Coverage became more neutral and more about adults, but not more celebratory. By Billy Hall.">
+<meta property="og:url" content="https://billyhallxyz.github.io/writing/adhd-in-the-papers.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<style>
+  .chart{margin:30px 0;font-family:Inter,system-ui,sans-serif}
+  .chart h3{font:700 16px/1.3 Inter,system-ui,sans-serif;margin:0 0 4px}
+  .chart .sub{font-size:14px;color:var(--mute);margin:0 0 8px}
+  .chart .key{display:flex;gap:18px;flex-wrap:wrap;list-style:none;padding:0;margin:0 0 6px;font-size:14px}
+  .chart .key li::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+  .chart .multi{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .chart .multi h4{font:600 14px/1.3 Inter,system-ui,sans-serif;margin:0;color:var(--mute)}
+  .chart-svg{width:100%;height:auto;display:block;overflow:visible}
+  .chart-svg .grid{stroke:var(--rule);stroke-width:1}
+  .chart-svg .base{stroke:var(--mute);stroke-width:1}
+  .chart-svg .ax{font-size:11px;fill:var(--mute)}
+  .chart-svg .lab{font-size:12px;fill:var(--ink)}
+  .chart-svg .val{font-size:11px;fill:var(--ink)}
+  .chart-svg .b.old{fill:light-dark(#3f7cc4,#6a9de0)}
+  .chart-svg .b.new{fill:light-dark(#d4231c,#f0544a)}
+  .chart-svg .hit{fill:transparent}
+  .chart-svg .hit:hover{fill:light-dark(rgba(0,0,0,.05),rgba(255,255,255,.07))}
+  .key .old{--c:light-dark(#3f7cc4,#6a9de0)}
+  .key .new{--c:light-dark(#d4231c,#f0544a)}
+  .chart details{font-size:14px;margin-top:6px}
+  .chart summary{cursor:pointer;color:var(--redink);font-weight:600}
+  .tbl{border-collapse:collapse;width:100%;font:14px/1.4 Inter,system-ui,sans-serif;margin:10px 0}
+  .tbl th,.tbl td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+  .tbl th{font-weight:700;border-bottom:2px solid var(--ink)}
+  .tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}
+  @media (max-width:560px){.chart .multi{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="prog" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Main">
+  <a class="me" href="../index.html">Billy Hall</a>
+  <ul>
+    <li><a href="../index.html#writing">Writing</a></li>
+    <li><a href="../index.html#film">Film</a></li>
+    <li><a href="../index.html#notes">Notes</a></li>
+    <li><a href="../index.html#trips">Trips and talks</a></li>
+    <li><a href="../index.html#about">About</a></li>
+  </ul>
+</nav>
+
+<article class="band">
+  <div class="art">
+    <p class="kicker">Content analysis</p>
+    <h1>From deficit to neutral: ADHD in the papers</h1>
+    <p class="stand">Is ADHD now a superpower? I read 535 articles from The Guardian and The Observer, fifteen years apart, to see whether the newspapers had caught up with the dating apps. They had changed, but not in the way I expected.</p>
+    <p class="by">By Billy Hall · December 2026 · <span id="rt">7 min read</span></p>
+
+    <div class="body">
+      <p>In an <i>Observer</i> feature on body dysmorphia, a colleague of the clinicians treating it joked: "You see people on dating [apps] saying, 'Living with ADHD, looking for love'" (Wiseman, 2026). For some people, ADHD now seems to be something to advertise. That is a long way from the UK press of the 2000s, which framed it around "the problem child" (Horton-Salway, 2011).</p>
+      <p>Attention deficit hyperactivity disorder (ADHD) is a neurodevelopmental condition marked by persistent inattention, hyperactivity and impulsivity (APA, 2013). It was long seen as a childhood diagnosis, but it is increasingly recognised in adults (<a href="https://www.nice.org.uk/guidance/ng87">NICE, 2018</a>), adult diagnoses are rising (DHSC, 2026), and neurodiversity advocates frame it as a difference rather than a deficit (Pietsch, Baes and Haslam, 2026).</p>
+      <p>How newspapers talk about it matters. News media are a "major vehicle of cultural transmission" (Pietsch, Baes and Haslam, 2026, p. 9): they shape what people understand about a condition, and how much stigma comes with it. Talking about strengths, or a "superpower", might push back against that stigma, but it could also play down real difficulties. So I wanted to know whether the mainstream press has taken up this newer view, or whether it is still confined to social media and dating apps.</p>
+
+      <h2>What we already knew</h2>
+      <p>Most research on ADHD in UK newspapers covers the earlier period. Horton-Salway (2011) found two competing ways of explaining it, one biological and one psychosocial, both presenting ADHD as a problem to be fixed. Coverage from 2009–11 was dominated by "extreme stories about victims, villains or heroes", with ADHD shown as a largely male condition (<a href="https://oro.open.ac.uk/34459/">Horton-Salway, 2013</a>). Vilar-Lluch and Price (2026, p. 78) traced the "disruptive boys" stereotype into 2013. Much less is known about what has happened since, as the diagnosis has widened. So I asked two questions: how did the language used about ADHD in <i>The Guardian</i> and <i>The Observer</i> change between 2009–11 and 2024–26, and has strengths language pushed out deficit language?</p>
+
+      <h2>How I did it</h2>
+      <p>I used quantitative content analysis: a systematic count of how articles describe a subject, using fixed rules so the counts can be compared. I collected every print article in the two papers that mentioned ADHD from two windows, January 2009 to December 2011 and January 2024 to October 2026, using the Factiva news database. The early window sits between two landmarks: NICE's recognition of adult ADHD in 2008 (Vilar-Lluch and Price, 2026, p. 68) and the DSM-5 in 2013, which broadened the diagnostic criteria (APA, 2013). The recent one covers the rise in adult diagnoses and the government's <a href="https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report">independent review</a> of mental health conditions, ADHD and autism (DHSC, 2026).</p>
+      <p>I chose these two papers as a best-case test. As centre-left broadsheets with large society, health and lifestyle sections, they are among the UK papers most likely to have taken up "superpower" language. If it has reached the mainstream press, it should show up here.</p>
+      <p>After removing repeats, letters, corrections and listings, I had 535 articles. I split them into two layers: articles where ADHD is central (it is the headline subject, or the article's main point changes without it) and articles that only mention it.</p>
+      <table class="tbl">
+        <caption class="cap" style="caption-side:bottom;text-align:left;margin-top:6px">Articles coded, by layer and period.</caption>
+        <thead><tr><th scope="col"></th><th scope="col" class="n">2009–11</th><th scope="col" class="n">2024–26</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">ADHD central</th><td class="n">15</td><td class="n">55</td></tr>
+          <tr><th scope="row">ADHD mentioned</th><td class="n">165</td><td class="n">300</td></tr>
+        </tbody>
+      </table>
+      <p>Each article was coded for three kinds of language. Deficit language meant words of suffering applied to ADHD itself ("suffers from ADHD"); neutral language meant the less stigmatising forms ("has ADHD", "with ADHD"), both following Vilar-Lluch and Price (2026, pp. 71–77). Strengths language counted only where the positive was linked to ADHD itself. I also coded who had ADHD, the topic and the type of article. An AI tool (Claude) did a first pass with my codebook, recording the quoted phrase behind every code; I then coded twenty articles blind and agreed with it 83% of the time. The results held when I looked at <i>The Guardian</i> alone, and no single writer contributed more than three of the central articles in either period.</p>
+
+      <h2>Less deficit, but no superpower</h2>
+      <p>I expected strengths language to rise a lot. It didn't. The biggest change was a move away from deficit, but not towards celebration. Among the articles where ADHD was central, those portraying it mainly as a deficit fell from 11 of 15 (73%) to 11 of 55 (20%), while neutral portrayals rose from 3 of 15 (20%) to 36 of 55 (65%). Not one article, in either period, was mainly about strengths. The articles that only mention ADHD point the same way: deficit language fell from 15% to 8%, and neutral language rose from 26% to 42%.</p>
+
+      <figure class="chart" aria-labelledby="f1t">
+        <h3 id="f1t">Figure 1. Overall portrayal where ADHD is central</h3>
+        <p class="sub">Share of articles in each period</p>
+        <ul class="key"><li class="old">2009–11 (n = 15)</li><li class="new">2024–26 (n = 55)</li></ul>
+        <svg viewBox="0 0 514 280" role="img" aria-labelledby="f1t" class="chart-svg">
+<line x1="34" x2="510" y1="240.0" y2="240.0" class="grid"/><text x="28" y="244.0" class="ax" text-anchor="end">0</text>
+<line x1="34" x2="510" y1="188.5" y2="188.5" class="grid"/><text x="28" y="192.5" class="ax" text-anchor="end">20</text>
+<line x1="34" x2="510" y1="137.0" y2="137.0" class="grid"/><text x="28" y="141.0" class="ax" text-anchor="end">40</text>
+<line x1="34" x2="510" y1="85.5" y2="85.5" class="grid"/><text x="28" y="89.5" class="ax" text-anchor="end">60</text>
+<line x1="34" x2="510" y1="34.0" y2="34.0" class="grid"/><text x="28" y="38.0" class="ax" text-anchor="end">80</text>
+<path d="M52.0,240.0V55.2Q52.0,51.2 56.0,51.2H88.0Q92.0,51.2 92.0,55.2V240.0Z" class="b old"/>
+<rect x="52.0" y="34" width="40" height="206" class="hit"><title>Mainly deficit, 2009–11: 11 of 15 (73%)</title></rect>
+<text x="72.0" y="45.2" class="val" text-anchor="middle">73%</text>
+<path d="M94.0,240.0V192.5Q94.0,188.5 98.0,188.5H130.0Q134.0,188.5 134.0,192.5V240.0Z" class="b new"/>
+<rect x="94.0" y="34" width="40" height="206" class="hit"><title>Mainly deficit, 2024–26: 11 of 55 (20%)</title></rect>
+<text x="114.0" y="182.5" class="val" text-anchor="middle">20%</text>
+<text x="93.0" y="258" class="lab" text-anchor="middle">Mainly deficit</text>
+<path d="M170.0,240.0V192.5Q170.0,188.5 174.0,188.5H206.0Q210.0,188.5 210.0,192.5V240.0Z" class="b old"/>
+<rect x="170.0" y="34" width="40" height="206" class="hit"><title>Neutral, 2009–11: 3 of 15 (20%)</title></rect>
+<text x="190.0" y="182.5" class="val" text-anchor="middle">20%</text>
+<path d="M212.0,240.0V75.5Q212.0,71.5 216.0,71.5H248.0Q252.0,71.5 252.0,75.5V240.0Z" class="b new"/>
+<rect x="212.0" y="34" width="40" height="206" class="hit"><title>Neutral, 2024–26: 36 of 55 (65%)</title></rect>
+<text x="232.0" y="65.5" class="val" text-anchor="middle">65%</text>
+<text x="211.0" y="258" class="lab" text-anchor="middle">Neutral</text>
+<path d="M288.0,240.0V226.8Q288.0,222.8 292.0,222.8H324.0Q328.0,222.8 328.0,226.8V240.0Z" class="b old"/>
+<rect x="288.0" y="34" width="40" height="206" class="hit"><title>Mixed, 2009–11: 1 of 15 (7%)</title></rect>
+<text x="308.0" y="216.8" class="val" text-anchor="middle">7%</text>
+<path d="M330.0,240.0V206.5Q330.0,202.5 334.0,202.5H366.0Q370.0,202.5 370.0,206.5V240.0Z" class="b new"/>
+<rect x="330.0" y="34" width="40" height="206" class="hit"><title>Mixed, 2024–26: 8 of 55 (15%)</title></rect>
+<text x="350.0" y="196.5" class="val" text-anchor="middle">15%</text>
+<text x="329.0" y="258" class="lab" text-anchor="middle">Mixed</text>
+<rect x="406.0" y="34" width="40" height="206" class="hit"><title>Mainly strengths, 2009–11: 0 of 15 (0%)</title></rect>
+<text x="426.0" y="234.0" class="val" text-anchor="middle">0%</text>
+<rect x="448.0" y="34" width="40" height="206" class="hit"><title>Mainly strengths, 2024–26: 0 of 55 (0%)</title></rect>
+<text x="468.0" y="234.0" class="val" text-anchor="middle">0%</text>
+<text x="447.0" y="258" class="lab" text-anchor="middle">Mainly strengths</text>
+<line x1="34" x2="510" y1="240.0" y2="240.0" class="base"/>
+</svg>
+
+        <details><summary>Show as a table</summary>
+          <table class="tbl"><thead><tr><th scope="col">Portrayal</th><th scope="col" class="n">2009–11</th><th scope="col" class="n">2024–26</th></tr></thead><tbody>
+            <tr><th scope="row">Mainly deficit</th><td class="n">11 (73%)</td><td class="n">11 (20%)</td></tr>
+            <tr><th scope="row">Neutral</th><td class="n">3 (20%)</td><td class="n">36 (65%)</td></tr>
+            <tr><th scope="row">Mixed</th><td class="n">1 (7%)</td><td class="n">8 (15%)</td></tr>
+            <tr><th scope="row">Mainly strengths</th><td class="n">0 (0%)</td><td class="n">0 (0%)</td></tr>
+          </tbody></table>
+        </details>
+      </figure>
+
+      <p>The early deficit framing was explicit. A 2009 column noted that "The diagnosis of ADHD is fashionable" and that "Some argue that 10% or more of our children suffer from it" (Dr Crippen, 2009). By 2024–26 the hard news was almost all neutral: 23 of 26 stories, and never mixed. Fifteen of those 26 were about services and policy, such as waiting lists, private clinics and costs, rather than judgements about ADHD itself.</p>
+
+      <h2>From children to adults, from causes to services</h2>
+      <p>Who the coverage was about changed too. Among the central articles, children were the subject in 12 of 15 in 2009–11 (80%) but only 7 of 55 in 2024–26 (13%); adults rose from 1 of 15 (7%) to 20 of 55 (36%). The passing mentions show the same move. This fits Conrad and Potter's (2000) account of ADHD expanding into an adult category, and it is a clear break from earlier studies, which found children were still "the prototypical age group" (Vilar-Lluch and Price, 2026, p. 76) and ADHD presented as largely male (Horton-Salway, 2013).</p>
+      <p>The argument changed as well. In 2009–11 it was about causes. A 2010 genetics story quoted a researcher saying "ADHD is a genetic disease" (Boseley, 2010), and a response column asked: "Does the belief that such problems have a biological cause really help to reduce stigma?" (Goldacre, 2010). That is Horton-Salway's (2011) biological versus psychosocial debate, still live. By 2024–26 the argument was about diagnosis and services, which went from none of the 15 central articles to 20 of 55, while research findings fell from 7 of 15 to 3 of 55. A 2026 front-page report on the government review led on "an increasing risk of overdiagnosis of autism and attention deficit hyperactivity disorder" (Campbell and Bawden, 2026), even though the review itself did not find overdiagnosis happening at scale (DHSC, 2026). The contest moved from whether ADHD is biological to whether it is over-diagnosed. Adult ADHD has become a policy story rather than a parenting story.</p>
+
+      <h2>Where the superpower lives</h2>
+      <p>Strengths language did rise, but from a low base and only in certain places. Among central articles it went from 1 of 15 (7%) to 11 of 55 (20%); among passing mentions, from 1% to 6%. It never appeared in hard news, in either layer or either period. It followed celebrity: in recent passing mentions, celebrity pieces used it four times as often as others (12% against 3%). And it was concentrated in the Sunday paper: 12% of recent passing mentions in <i>The Observer</i>, against 3% in <i>The Guardian</i>.</p>
+
+      <figure class="chart" aria-labelledby="f2t">
+        <h3 id="f2t">Figure 2. Language used about ADHD</h3>
+        <p class="sub">Share of articles using each kind of language. An article can use more than one.</p>
+        <ul class="key"><li class="old">2009–11</li><li class="new">2024–26</li></ul>
+        <div class="multi">
+          <div><h4>ADHD central (n = 15, 55)</h4><svg viewBox="0 0 396 260" role="img" aria-labelledby="f2t" class="chart-svg">
+<line x1="34" x2="392" y1="220.0" y2="220.0" class="grid"/><text x="28" y="224.0" class="ax" text-anchor="end">0</text>
+<line x1="34" x2="392" y1="182.8" y2="182.8" class="grid"/><text x="28" y="186.8" class="ax" text-anchor="end">20</text>
+<line x1="34" x2="392" y1="145.6" y2="145.6" class="grid"/><text x="28" y="149.6" class="ax" text-anchor="end">40</text>
+<line x1="34" x2="392" y1="108.4" y2="108.4" class="grid"/><text x="28" y="112.4" class="ax" text-anchor="end">60</text>
+<line x1="34" x2="392" y1="71.2" y2="71.2" class="grid"/><text x="28" y="75.2" class="ax" text-anchor="end">80</text>
+<line x1="34" x2="392" y1="34.0" y2="34.0" class="grid"/><text x="28" y="38.0" class="ax" text-anchor="end">100</text>
+<path d="M52.0,220.0V174.4Q52.0,170.4 56.0,170.4H88.0Q92.0,170.4 92.0,174.4V220.0Z" class="b old"/>
+<rect x="52.0" y="34" width="40" height="186" class="hit"><title>Deficit, 2009–11: 4 of 15 (27%)</title></rect>
+<text x="72.0" y="164.4" class="val" text-anchor="middle">27%</text>
+<path d="M94.0,220.0V186.8Q94.0,182.8 98.0,182.8H130.0Q134.0,182.8 134.0,186.8V220.0Z" class="b new"/>
+<rect x="94.0" y="34" width="40" height="186" class="hit"><title>Deficit, 2024–26: 11 of 55 (20%)</title></rect>
+<text x="114.0" y="176.8" class="val" text-anchor="middle">20%</text>
+<text x="93.0" y="238" class="lab" text-anchor="middle">Deficit</text>
+<path d="M170.0,220.0V112.4Q170.0,108.4 174.0,108.4H206.0Q210.0,108.4 210.0,112.4V220.0Z" class="b old"/>
+<rect x="170.0" y="34" width="40" height="186" class="hit"><title>Neutral, 2009–11: 9 of 15 (60%)</title></rect>
+<text x="190.0" y="102.4" class="val" text-anchor="middle">60%</text>
+<path d="M212.0,220.0V68.4Q212.0,64.4 216.0,64.4H248.0Q252.0,64.4 252.0,68.4V220.0Z" class="b new"/>
+<rect x="212.0" y="34" width="40" height="186" class="hit"><title>Neutral, 2024–26: 46 of 55 (84%)</title></rect>
+<text x="232.0" y="58.4" class="val" text-anchor="middle">84%</text>
+<text x="211.0" y="238" class="lab" text-anchor="middle">Neutral</text>
+<path d="M288.0,220.0V211.6Q288.0,207.6 292.0,207.6H324.0Q328.0,207.6 328.0,211.6V220.0Z" class="b old"/>
+<rect x="288.0" y="34" width="40" height="186" class="hit"><title>Strengths, 2009–11: 1 of 15 (7%)</title></rect>
+<text x="308.0" y="201.6" class="val" text-anchor="middle">7%</text>
+<path d="M330.0,220.0V186.8Q330.0,182.8 334.0,182.8H366.0Q370.0,182.8 370.0,186.8V220.0Z" class="b new"/>
+<rect x="330.0" y="34" width="40" height="186" class="hit"><title>Strengths, 2024–26: 11 of 55 (20%)</title></rect>
+<text x="350.0" y="176.8" class="val" text-anchor="middle">20%</text>
+<text x="329.0" y="238" class="lab" text-anchor="middle">Strengths</text>
+<line x1="34" x2="392" y1="220.0" y2="220.0" class="base"/>
+</svg>
+</div>
+          <div><h4>ADHD mentioned (n = 165, 300)</h4><svg viewBox="0 0 396 260" role="img" aria-labelledby="f2t" class="chart-svg">
+<line x1="34" x2="392" y1="220.0" y2="220.0" class="grid"/><text x="28" y="224.0" class="ax" text-anchor="end">0</text>
+<line x1="34" x2="392" y1="182.8" y2="182.8" class="grid"/><text x="28" y="186.8" class="ax" text-anchor="end">20</text>
+<line x1="34" x2="392" y1="145.6" y2="145.6" class="grid"/><text x="28" y="149.6" class="ax" text-anchor="end">40</text>
+<line x1="34" x2="392" y1="108.4" y2="108.4" class="grid"/><text x="28" y="112.4" class="ax" text-anchor="end">60</text>
+<line x1="34" x2="392" y1="71.2" y2="71.2" class="grid"/><text x="28" y="75.2" class="ax" text-anchor="end">80</text>
+<line x1="34" x2="392" y1="34.0" y2="34.0" class="grid"/><text x="28" y="38.0" class="ax" text-anchor="end">100</text>
+<path d="M52.0,220.0V196.9Q52.0,192.9 56.0,192.9H88.0Q92.0,192.9 92.0,196.9V220.0Z" class="b old"/>
+<rect x="52.0" y="34" width="40" height="186" class="hit"><title>Deficit, 2009–11: 24 of 165 (15%)</title></rect>
+<text x="72.0" y="186.9" class="val" text-anchor="middle">15%</text>
+<path d="M94.0,220.0V209.1Q94.0,205.1 98.0,205.1H130.0Q134.0,205.1 134.0,209.1V220.0Z" class="b new"/>
+<rect x="94.0" y="34" width="40" height="186" class="hit"><title>Deficit, 2024–26: 24 of 300 (8%)</title></rect>
+<text x="114.0" y="199.1" class="val" text-anchor="middle">8%</text>
+<text x="93.0" y="238" class="lab" text-anchor="middle">Deficit</text>
+<path d="M170.0,220.0V175.5Q170.0,171.5 174.0,171.5H206.0Q210.0,171.5 210.0,175.5V220.0Z" class="b old"/>
+<rect x="170.0" y="34" width="40" height="186" class="hit"><title>Neutral, 2009–11: 43 of 165 (26%)</title></rect>
+<text x="190.0" y="165.5" class="val" text-anchor="middle">26%</text>
+<path d="M212.0,220.0V146.5Q212.0,142.5 216.0,142.5H248.0Q252.0,142.5 252.0,146.5V220.0Z" class="b new"/>
+<rect x="212.0" y="34" width="40" height="186" class="hit"><title>Neutral, 2024–26: 125 of 300 (42%)</title></rect>
+<text x="232.0" y="136.5" class="val" text-anchor="middle">42%</text>
+<text x="211.0" y="238" class="lab" text-anchor="middle">Neutral</text>
+<path d="M288.0,220.0V220.0Q288.0,218.9 289.1,218.9H326.9Q328.0,218.9 328.0,220.0V220.0Z" class="b old"/>
+<rect x="288.0" y="34" width="40" height="186" class="hit"><title>Strengths, 2009–11: 1 of 165 (1%)</title></rect>
+<text x="308.0" y="212.9" class="val" text-anchor="middle">1%</text>
+<path d="M330.0,220.0V212.8Q330.0,208.8 334.0,208.8H366.0Q370.0,208.8 370.0,212.8V220.0Z" class="b new"/>
+<rect x="330.0" y="34" width="40" height="186" class="hit"><title>Strengths, 2024–26: 18 of 300 (6%)</title></rect>
+<text x="350.0" y="202.8" class="val" text-anchor="middle">6%</text>
+<text x="329.0" y="238" class="lab" text-anchor="middle">Strengths</text>
+<line x1="34" x2="392" y1="220.0" y2="220.0" class="base"/>
+</svg>
+</div>
+        </div>
+        <details><summary>Show as a table</summary>
+          <table class="tbl"><thead><tr><th scope="col">Language</th><th scope="col" class="n">Central 2009–11</th><th scope="col" class="n">Central 2024–26</th><th scope="col" class="n">Mentioned 2009–11</th><th scope="col" class="n">Mentioned 2024–26</th></tr></thead><tbody>
+            <tr><th scope="row">Deficit ("suffers")</th><td class="n">4 (27%)</td><td class="n">11 (20%)</td><td class="n">24 (15%)</td><td class="n">24 (8%)</td></tr>
+            <tr><th scope="row">Neutral ("has ADHD")</th><td class="n">9 (60%)</td><td class="n">46 (84%)</td><td class="n">43 (26%)</td><td class="n">125 (42%)</td></tr>
+            <tr><th scope="row">Strengths ("superpower")</th><td class="n">1 (7%)</td><td class="n">11 (20%)</td><td class="n">1 (1%)</td><td class="n">18 (6%)</td></tr>
+          </tbody></table>
+        </details>
+      </figure>
+
+      <p>You might expect the superpower idea to hide in passing mentions, taken for granted in celebrity profiles. It doesn't: proportionally, it is far more common where ADHD is the subject (20% against 6%). The superpower isn't a background assumption. It is something the press argues about when it writes about ADHD directly, and it is often contested. Under a standfirst reading "People may be told their condition is a gift", Shaparak Khorsandi concludes: "If anything, it has held me back" (Khorsandi, 2024). A 2026 sport feature asked whether ADHD is "really a superpower for elite athletes", reporting how the framing "can be invalidating" (John, 2026). The darts player James Wade called the stereotype "so horseshit, very 1960s" (Simms, 2025a). Positive uses do exist (a 2025 profile reports that Heston Blumenthal believes his ADHD "has allowed him to hyper-focus"; Moshakis, 2025), but they sit in features and interviews, alongside doubt.</p>
+      <p>Much of the recent positive language is about being diagnosed, not about ADHD itself. Jean Ward described "an empowerment that comes with diagnosis" (Cocozza, 2025). Nadia Sawalha said "Receiving an ADHD diagnosis at 58 made me feel less of an impostor" (Myers, 2024). Mark Phillips said, "Everything made sense once I got my ADHD diagnosis" (Simms, 2025b). This is relief at finally having an explanation, not a claim that ADHD is a gift. Greater acceptance is not glamorisation, which is why so much recent coverage reads as neutral.</p>
+
+      <h2>What it adds up to</h2>
+      <p>Coverage of ADHD in these two papers became more neutral and more about adults, but not more celebratory. The superpower is a feature-page idea that the press debates rather than promotes.</p>
+      <p>These changes reflect a shift in what counts as news. In 2009–11 the question was what causes ADHD; in 2024–26 it is diagnosis and services, which makes coverage factual rather than evaluative. Harcup's (2020, pp. 24–29) news values help explain the split: hard news runs on bad news and the power elite, so it covers waiting lists and reviews, while features run on celebrity and entertainment, which is where the superpower turns up. The UK picture also differs from the US, where Pietsch, Baes and Haslam (2026) found a 20-fold rise in coverage alongside "a growing problematization of ADHD". In these papers, more coverage came with a move towards neutrality.</p>
+      <p>The study has limits: two related papers, print only, and just 15 central articles in the early period. But that is also the point of a best-case test. If strengths language is still a minority in the two liberal broadsheets most likely to have taken up neurodiversity, it is probably rarer elsewhere. ADHD in the UK press has become less about deficit without becoming a superpower. What it means now depends on where you find it: neutral in the news pages, argued over in the features.</p>
+    </div>
+
+    <section class="refs" aria-labelledby="refs-h">
+      <h2 id="refs-h">References</h2>
+      <ol>
+        <li>APA (2013) <i>Diagnostic and statistical manual of mental disorders: DSM-5</i>. 5th edition. Washington, DC, American Psychiatric Association.</li>
+        <li>Boseley, S. (2010) Strong genetic link to hyperactivity in children discovered. <i>The Guardian</i>. 30 September, p. 16.</li>
+        <li>Campbell, D. and Bawden, A. (2026) NHS at risk of "system failures" as demand for ADHD and autism care soars, inquiry finds. <i>The Guardian</i>. 9 October, p. 1.</li>
+        <li>Cocozza, P. (2025) A new start after 60: I was diagnosed with ADHD – and stopped hating myself. <i>The Guardian</i>. 6 January, p. 2.</li>
+        <li>Conrad, P. and Potter, D. (2000) From hyperactive children to ADHD adults: observations on the expansion of medical categories. <i>Social Problems</i>. 47 (4), 559–582. <a href="https://doi.org/10.2307/3097135">Link</a></li>
+        <li>DHSC (2026) <i>Independent review into mental health conditions, ADHD and autism: final report</i>. 21 October. GOV.UK. <a href="https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report">Link</a></li>
+        <li>Dr Crippen (2009) Should nurses be prescribing drugs for children? <i>The Guardian</i>. 17 November, p. 16.</li>
+        <li>Goldacre, B. (2010) The stigma of ADHD sticks even when it's in the genes. <i>The Guardian</i>. 9 October, p. 18.</li>
+        <li>Harcup, T. (2020) <i>What's the point of news? A study in ethical journalism</i>. Cham, Palgrave Macmillan. <a href="https://doi.org/10.1007/978-3-030-39947-4">Link</a></li>
+        <li>Horton-Salway, M. (2011) Repertoires of ADHD in UK newspaper media. <i>Health</i>. 15 (5), 533–549. <a href="https://doi.org/10.1177/1363459310389626">Link</a></li>
+        <li>Horton-Salway, M. (2013) Gendering attention deficit hyperactivity disorder: a discursive analysis of UK newspaper stories. <i>Journal of Health Psychology</i>. 18 (8), 1085–1099. <a href="https://oro.open.ac.uk/34459/">Link</a></li>
+        <li>John, E. (2026) Inspirational success stories are great but is ADHD really a superpower for elite athletes? <i>The Guardian</i>. 18 April, p. 35.</li>
+        <li>Khorsandi, S. (2024) Has it made me creative, or held me back? Shaparak Khorsandi on being diagnosed with ADHD in her 40s. <i>The Guardian</i>. 6 June, p. 5.</li>
+        <li>Moshakis, A. (2025) "It's part of who I am": Heston Blumenthal on the bipolar diagnosis that saved his life. <i>The Observer</i>. 17 March.</li>
+        <li>Myers, H. (2024) Nadia Sawalha: "I can be ball-breaking and soppy". <i>The Observer</i>. 31 August.</li>
+        <li>NICE (2018) <i>Attention deficit hyperactivity disorder: diagnosis and management</i> (NICE guideline NG87). 14 March. <a href="https://www.nice.org.uk/guidance/ng87">Link</a></li>
+        <li>Pietsch, N., Baes, N. and Haslam, N. (2026) Shifting focus: changing representations of ADHD in US news media. <i>SSM – Mental Health</i>. 10, 100710. <a href="https://doi.org/10.1016/j.ssmmh.2026.100710">Link</a></li>
+        <li>Simms, G. (2025a) "I want to tell my 20-year-old self it will be all right, don't try so hard". <i>The Observer</i>. 9 November, pp. 16–17.</li>
+        <li>Simms, G. (2025b) "Everything made sense once I got my ADHD diagnosis". <i>The Observer</i>. 16 November, pp. 14–15.</li>
+        <li>Vilar-Lluch, S. and Price, H. (2026) Exploring ADHD stereotypes in the British press over time: from disruptive boys to contested diagnosis. In: Kondo, K., Vilar-Lluch, S., Tsimpiri, M., Zhou, T. and Musolff, A. (eds) <i>Discourses of inclusive and exclusionary health communication</i>. London, Routledge. pp. 64–81. <a href="https://doi.org/10.4324/9781003499534-6">Link</a></li>
+        <li>Wiseman, E. (2026) What happens when your own reflection becomes unbearable? <i>The Observer</i>. 9 August, pp. 8–13.</li>
+      </ol>
+      <p>Newspaper articles are cited from their print editions, retrieved through Factiva. Web sources accessed 9 November 2026.</p>
+    </section>
+    <p class="note">This piece began as an essay for my MSc in Science Communication at Imperial College London.</p>
+    <a class="btn" href="../index.html#writing">More writing</a>
+  </div>
+</article>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p><a href="../index.html">Billy Hall</a> · Science and health communication</p>
+    <p>Find me on <a href="https://www.linkedin.com/in/billy-hall-6706922b1/">LinkedIn</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const bar=document.querySelector('.prog');
+  const body=document.querySelector('.body');
+  const words=body?Array.from(body.querySelectorAll(':scope>p,:scope>h2')).map(e=>e.textContent).join(' ').trim().split(/\s+/).length:0;
+  const rt=document.getElementById('rt'); if(rt&&words) rt.textContent=Math.max(1,Math.round(words/230))+' min read';
+  const upd=()=>{const h=document.documentElement;const max=h.scrollHeight-h.clientHeight;bar.style.transform=`scaleX(${max>0?Math.min(1,h.scrollTop/max):0})`;};
+  addEventListener('scroll',upd,{passive:true}); upd();
+}
+</script>
+</body>
+</html>
