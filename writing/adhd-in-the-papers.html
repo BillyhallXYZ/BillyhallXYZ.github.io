@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>From deficit to neutral: ADHD in the papers</title>
 <meta name="claude:search" content="An essay page on a portfolio website reporting a content analysis of how two British newspapers wrote about ADHD in 2009 to 2011 and 2024 to 2026, with bar charts. Also known as a media study, newspaper analysis or research write-up.">
-<meta name="description" content="Is ADHD now a superpower? A content analysis of 535 Guardian and Observer articles, 2009–11 against 2024–26. By Billy Hall.">
+<meta name="description" content="Is ADHD now a superpower? An AI-assisted content analysis of 535 Guardian and Observer articles, 2009–11 against 2024–26. By Billy Hall.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
 <meta property="og:title" content="From deficit to neutral: ADHD in the papers">
@@ -62,7 +62,7 @@
   <div class="art">
     <p class="kicker">Content analysis</p>
     <h1>From deficit to neutral: ADHD in the papers</h1>
-    <p class="stand">Is ADHD now a superpower? I read 535 articles from The Guardian and The Observer, fifteen years apart, to see whether the newspapers had caught up with the dating apps. They had changed, but not in the way I expected.</p>
+    <p class="stand">Is ADHD now a superpower? I used AI to find out: a codebook I wrote, an AI model applying it to 535 Guardian and Observer articles fifteen years apart, and then me, marking its homework. The papers had changed, but not in the way I expected.</p>
     <p class="by">By Billy Hall · December 2026 · <span id="rt">7 min read</span></p>
 
     <div class="body">
@@ -85,7 +85,12 @@
           <tr><th scope="row">ADHD mentioned</th><td class="n">165</td><td class="n">300</td></tr>
         </tbody>
       </table>
-      <p>Each article was coded for three kinds of language. Deficit language meant words of suffering applied to ADHD itself ("suffers from ADHD"); neutral language meant the less stigmatising forms ("has ADHD", "with ADHD"), both following Vilar-Lluch and Price (2026, pp. 71–77). Strengths language counted only where the positive was linked to ADHD itself. I also coded who had ADHD, the topic and the type of article. An AI tool (Claude) did a first pass with my codebook, recording the quoted phrase behind every code; I then coded twenty articles blind and agreed with it 83% of the time. The results held when I looked at <i>The Guardian</i> alone, and no single writer contributed more than three of the central articles in either period.</p>
+      <h2>Letting a machine do the reading, then checking it</h2>
+      <p>The brief suggested about 30 articles. I wanted enough to test whether the passing mentions told a different story from the headline ones, which meant a sample far larger than I could read closely by hand in the time. So the interesting part of this study is not how many articles I read. It is how the coding was done, and how I checked it.</p>
+      <p>First I wrote the codebook myself and fixed it before any coding started. Each article was coded for three kinds of language. Deficit language meant words of suffering applied to ADHD itself ("suffers from ADHD"); neutral language meant the less stigmatising forms ("has ADHD", "with ADHD"), both following Vilar-Lluch and Price (2026, pp. 71–77). Strengths language counted only where the positive was linked to ADHD itself. I also coded who had ADHD, the topic and the type of article, and gave each central article an overall portrayal.</p>
+      <p>Then an AI model (Claude) extracted the metadata and applied that codebook to all 535 articles, under one rule that makes the whole thing auditable: every single code had to come with the exact phrase from the article that justified it. A code with no quote behind it is a guess, and a code with a quote can be checked in seconds.</p>
+      <p>Then I audited it, in four ways. I reviewed every row the model had flagged as a borderline call and changed the codes where I disagreed. I went back through the sample for articles it had missed, which moved the early central count from 14 to 15 and the recent one from 49 to 55. I coded twenty of the central articles blind, with the model's codes hidden until I had finished, and we agreed 83% of the time. And the counts behind every figure here are spreadsheet formulas over the coded data, not numbers typed in by hand.</p>
+      <p>83% is not perfect, and I would not want it to look like it is. It is a stated, testable number, which is more than most hand-coded studies of this size offer, and the disagreements were concentrated in the judgement calls rather than the language codes. Two robustness checks back the findings up: the results held when I looked at <i>The Guardian</i> alone, since <i>The Observer</i> was sold in 2025, and no single writer contributed more than three of the central articles in either period, so the pattern isn't one columnist's voice.</p>
 
       <h2>Less deficit, but no superpower</h2>
       <p>I expected strengths language to rise a lot. It didn't. The biggest change was a move away from deficit, but not towards celebration. Among the articles where ADHD was central, those portraying it mainly as a deficit fell from 11 of 15 (73%) to 11 of 55 (20%), while neutral portrayals rose from 3 of 15 (20%) to 36 of 55 (65%). Not one article, in either period, was mainly about strengths. The articles that only mention ADHD point the same way: deficit language fell from 15% to 8%, and neutral language rose from 26% to 42%.</p>
