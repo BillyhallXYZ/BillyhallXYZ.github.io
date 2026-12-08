@@ -189,5 +189,9 @@ html{scroll-behavior:smooth}
 .nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 88%,transparent)}
 }
 
-.refbox{border:2px solid var(--ink);padding:clamp(18px,2.4vw,28px);background:var(--bg)}
-.refbox p{margin:0 0 12px}.refbox .cap{margin:14px 0 0}
+
+.promo{border-top:1px solid var(--rule);background:var(--bg)}
+.promo .wrap{max-width:760px}
+.promo h2{font-size:clamp(24px,3vw,32px);margin-bottom:10px}
+.promo p{margin:0 0 12px;color:var(--mute)}.promo .cap{margin-top:12px}
+.promo .btn{margin-top:0}
