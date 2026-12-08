@@ -32,40 +32,35 @@
   </ul>
 </nav>
 
-<header class="mast" id="top">
-  <div class="wrap">
-    <h1>Billy Hall</h1>
-    <p class="issue">Science and health communication<br>London, 2026</p>
+<header class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true">
+      <img src="img/flanders-group.jpg" alt="" data-cap="With the Imperial science communication community, Flanders House" style="object-position:center 40%" class="on" decoding="async">
+      <img src="img/shenzhen.jpg" alt="" data-cap="CUHK-Shenzhen, June 2025" style="object-position:center 50%" loading="lazy" decoding="async">
+      <img src="img/radio-studio.jpg" alt="" data-cap="In the radio studio, Imperial" style="object-position:center 45%" loading="lazy" decoding="async">
+      <img src="img/hanoi-15.jpg" alt="" data-cap="Hanoi, the night shift at Long Biên" style="object-position:center 50%" loading="lazy" decoding="async">
+      <img src="img/hai-hall.jpg" alt="" data-cap="Health + AI Tech Show, London" style="object-position:center 50%" loading="lazy" decoding="async">
+      <img src="img/tv-set.jpg" alt="" data-cap="In the TV studio, Imperial" style="object-position:center 50%" loading="lazy" decoding="async">
+      <img src="img/royal-society.jpg" alt="" data-cap="The Royal Society, November 2026" style="object-position:center 55%" loading="lazy" decoding="async">
+      <img src="img/warsaw-entrance.jpg" alt="" data-cap="Kopernik Science Centre, Warsaw" style="object-position:center 40%" loading="lazy" decoding="async">
   </div>
-</header>
-
-<section class="cover" aria-label="In this issue">
-  <div class="wrap">
-    <figure>
-      <img src="img/billy-lecture.jpg" alt="Billy Hall listening in a lecture theatre at CUHK-Shenzhen" width="1600" height="1067">
-      <figcaption>At CUHK-Shenzhen, 2025</figcaption>
-    </figure>
-    <ol class="lines">
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-in">
+    <p class="issue">Science and health communication · London, 2026</p>
+    <h1>Billy Hall</h1>
+    <p class="intro">I'm a science communicator working where health, AI and the media meet. I trained in medical sciences at UCL, worked on the NHS 111 phone line, and am currently studying the MSc in Science Communication at Imperial College London. I like interviews, fieldwork and film best, and I write about what I find.</p>
+    <p class="hero-cta"><a class="btn" href="#writing">Read the writing</a><a class="btn ghost" href="#film">Watch the film</a></p>
+    <p class="hero-cap" aria-hidden="true"><span id="hero-cap">With the Imperial science communication community, Flanders House</span></p>
+  </div>
+  <ol class="lines" aria-label="In this issue">
       <li><a href="writing/who-owns-this-empire-business.html"><b>Jensen Huang as Walter White</b><span>What a Hong Kong magazine's Breaking Bad cover says about how we picture tech</span></a></li>
       <li><a href="#dissertation"><b>Would you rather your doctor or ChatGPT?</b><span>93 people rated answers to patients' questions without knowing who wrote them</span></a></li>
       <li><a href="#film"><b>Colorifix, on film</b><span>A short documentary on dyeing clothes with microbes</span></a></li>
       <li><a href="#writing"><b>ADHD in the papers</b><span>How UK coverage moved from deficit to neutral</span></a></li>
       <li><a href="#trips"><b>Shenzhen, AI and health</b><span>Notes from an exchange in China's tech city</span></a></li>
     </ol>
-  </div>
-</section>
+</header>
 
 <div class="ticker" aria-hidden="true"><div class="run"></div></div>
-
-<section class="band">
-  <div class="wrap">
-    <p class="intro">I'm a science communicator working where health, AI and the media meet. I trained in medical sciences at UCL, worked on the NHS 111 phone line, and am currently studying the MSc in Science Communication at Imperial College London. I like interviews, fieldwork and film best, and I write about what I find.</p>
-    <figure class="group-fig">
-      <img src="img/flanders-group.jpg" alt="A large group of students and guests gathered in a panelled room at Flanders House, some kneeling at the front" width="1100" height="825" loading="lazy">
-      <figcaption class="cap">With students, alumni and professionals from the Imperial science communication community at Flanders House, 16 September 2026. I'm now on the Imperial MSc in Science Communication.</figcaption>
-    </figure>
-  </div>
-</section>
 
 <section class="band blush" aria-labelledby="featured">
   <div class="wrap lead">
@@ -352,7 +347,7 @@
 <script>
 {
   document.documentElement.classList.add('js');
-  const h=document.querySelector('.mast h1');
+  const h=document.querySelector('.hero h1');
   if(h){const t=h.textContent;h.setAttribute('aria-label',t);h.innerHTML=[...t].map((c,i)=>c===' '?' ':`<span class="ch" aria-hidden="true" style="--i:${i}">${c}</span>`).join('');}
   const words=['Health','AI','Media','Film','Radio','Patient education','China','Medicines','Interviews','Science on screen'];
   const run=document.querySelector('.ticker .run');
@@ -386,6 +381,24 @@
     car.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){show(i+(dx<0?1:-1));tick();}x0=null;});
     document.addEventListener('visibilitychange',()=>{if(document.hidden)clearInterval(timer);else tick();});
     setPlay(playing);
+  }
+  /* hero slideshow, scroll reveal and light parallax (all off under reduced motion) */
+  {
+    const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const bg=document.querySelector('.hero-bg');
+    if(bg&&!still){
+      const im=[...bg.querySelectorAll('img')],cap=document.getElementById('hero-cap');let n=0;
+      setInterval(()=>{if(document.hidden)return;im[n].classList.remove('on');n=(n+1)%im.length;im[n].classList.add('on');
+        if(cap){cap.classList.add('out');setTimeout(()=>{cap.textContent=im[n].dataset.cap;cap.classList.remove('out');},350);}},6500);
+      const hero=document.querySelector('.hero');let tick=false;
+      addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const y=scrollY;if(y<innerHeight*1.2)bg.style.transform=`translate3d(0,${y*0.25}px,0)`;tick=false;});},{passive:true});
+    }
+    if(!still&&'IntersectionObserver' in window){
+      const els=[...document.querySelectorAll('.band:not(.hero) :is(.head,.card,.trips article,.split>div,.split>figure,.facts li,.lead>*,.chips,.play,.mails)')];
+      document.documentElement.classList.add('rv-on');
+      const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
+      els.forEach((e,k)=>{e.classList.add('rv');e.style.setProperty('--d',(k%4)*70+'ms');io.observe(e);});
+    }
   }
   const btns=[...document.querySelectorAll('.chips button')];
   const cards=[...document.querySelectorAll('#cards .card')];
