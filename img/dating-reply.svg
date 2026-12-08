@@ -1,22 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" role="img" aria-labelledby="dtT dtD">
-<title id="dtT">A dating-app prompt and reply</title>
-<desc id="dtD">A mock dating-app chat. A card carries the prompt "We'll get along if" and the answer "You have ADHD" with two laughing-crying emoji. Beneath it a reply bubble reads "Living with ADHD, looking for love".</desc>
-<rect width="520" height="330" rx="20" fill="#ffffff"/>
-<rect x="0" y="0" width="520" height="330" rx="20" fill="none" stroke="#e9e4f7" stroke-width="2"/>
-
-<text x="260" y="36" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" fill="#9a93a8">Wed 19 Nov&#160; 14:08</text>
-
-<!-- prompt card -->
-<rect x="96" y="54" width="400" height="152" rx="16" fill="#f3f1f7"/>
-<text x="124" y="92" font-family="Inter,system-ui,sans-serif" font-size="16" fill="#3b3545">We'll get along if</text>
-<text x="124" y="140" font-family="Source Serif 4,Georgia,serif" font-size="33" font-weight="700" fill="#161320">You have ADHD</text>
-<text x="124" y="186" font-size="31">😂😭</text>
-
-<!-- reply bubble, overlapping like the app does -->
-<rect x="96" y="194" width="400" height="60" rx="16" fill="#ece9ff"/>
-<text x="124" y="231" font-family="Inter,system-ui,sans-serif" font-size="19" fill="#241f33">Living with ADHD, looking for love</text>
-
-<!-- outgoing bubble -->
-<rect x="196" y="268" width="300" height="48" rx="16" fill="#5b3df5"/>
-<text x="220" y="299" font-family="Inter,system-ui,sans-serif" font-size="18" fill="#ffffff">Is that a superpower or not?</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" role="img" aria-labelledby="dtT dtD">
+<title id="dtT">A dating-app prompt</title>
+<desc id="dtD">A dating-app prompt card. The small label reads "We'll get along if" and the large answer reads "You have ADHD", followed by a laughing-crying emoji and a crying emoji.</desc>
+<rect x="2" y="2" width="476" height="186" rx="18" fill="#f3f1f7"/>
+<text x="36" y="56" font-family="Inter,system-ui,sans-serif" font-size="17" fill="#3b3545">We'll get along if</text>
+<text x="36" y="110" font-family="Source Serif 4,Georgia,serif" font-size="36" font-weight="700" fill="#161320">You have ADHD</text>
+<text x="36" y="160" font-size="32">😂😭</text>
 </svg>
