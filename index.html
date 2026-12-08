@@ -311,6 +311,27 @@
   </div>
 </section>
 
+<section class="band" id="ai-eval" aria-labelledby="ai-eval-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="ai-eval-h">AI evaluation work</h2>
+      <p>What I do alongside the MSc, and a way in if you'd like to try it.</p>
+    </div>
+    <div class="split">
+      <div>
+        <p>Since December 2025 I've worked as an AI evaluator through DataAnnotation, a platform where contributors assess and write responses to help train AI models, including medical content. It sits close to my dissertation, which compared how people rate doctors' and ChatGPT's answers to patients' questions, and it's where I learned that careful reading of the brief is most of the job.</p>
+        <p>The work is remote and flexible, and it starts with an assessment. Projects and pay vary, and it can take a while for work to appear.</p>
+      </div>
+      <div class="refbox">
+        <p class="kicker">Referral link</p>
+        <p>If you'd like to apply, you can use my link.</p>
+        <p><a class="btn" id="da-link" href="#" rel="sponsored noopener" target="_blank">Apply to DataAnnotation</a></p>
+        <p class="cap">Disclosure: this is a referral link. If you sign up and complete approved work, I may be paid a referral reward at no cost to you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band blush" id="about" aria-labelledby="about-h">
   <div class="wrap split">
     <div>
@@ -349,6 +370,9 @@
   document.documentElement.classList.add('js');
   const h=document.querySelector('.hero h1');
   if(h){const t=h.textContent;h.setAttribute('aria-label',t);h.innerHTML=[...t].map((c,i)=>c===' '?' ':`<span class="ch" aria-hidden="true" style="--i:${i}">${c}</span>`).join('');}
+  /* DataAnnotation referral link: change this one line when it is used up */
+  const DA_REFERRAL='https://app.dataannotation.tech/worker_signup?ref=2c215454-df73-4816-92d3-ff4277f602bc';
+  const dl=document.getElementById('da-link');if(dl)dl.href=DA_REFERRAL;
   const words=['Health','AI','Media','Film','Radio','Patient education','China','Medicines','Interviews','Science on screen'];
   const run=document.querySelector('.ticker .run');
   if(run){const one=words.map(w=>`<span>${w}</span>`).join('');run.innerHTML=one+one;}
