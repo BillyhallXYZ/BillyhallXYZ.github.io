@@ -41,6 +41,17 @@
     .cap-sway.c{animation-duration:8s;animation-delay:-4s}
     @keyframes sway{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
   }
+  .tl{margin:30px 0}
+  .tl h3{font:700 16px/1.3 Inter,system-ui,sans-serif;margin:0 0 4px}
+  .tl .sub{font-size:14px;color:var(--mute);margin:0 0 6px}
+  .tl-svg{width:100%;height:auto;display:block;overflow:visible}
+  .tl-line{stroke:var(--acc);stroke-width:3}
+  .tl-dot{fill:var(--acc)}
+  .tl-date{font:700 12px Inter,system-ui,sans-serif;fill:var(--ink)}
+  .tl-txt{font:11px Inter,system-ui,sans-serif;fill:var(--mute)}
+  .gate{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
+  .gate div{border:2px solid var(--acc);border-radius:8px;padding:12px 14px;font:14px/1.4 Inter,system-ui,sans-serif}
+  .gate b{display:block;font-size:15px;margin-bottom:3px}
 </style>
 
 </head>
@@ -82,6 +93,12 @@
       </div>
       <p>I wanted to test that by asking three questions. Is there enough evidence that psilocybin beats the antidepressants we already have? Who actually gains from the change? And what does one country going first mean for everyone else?</p>
 
+      <h2 class="rev">Before it was a medicine</h2>
+      <p>Psilocybin was isolated in a Swiss laboratory in 1958, but it did not arrive in Western medicine on its own. In May 1957 <i>Life</i> magazine ran an article called "Seeking the Magic Mushroom", written by R. Gordon Wasson, a vice-president of J.P. Morgan who had trained in public relations, about a night he spent in a Mazatec ritual in the mountain village of Huautla de Jim&eacute;nez. The ceremony was conducted by a <i>curandera</i> named Mar&iacute;a Sabina, whom the article called Eva Mendez. A version of the piece was carried in a magazine inserted into thirty-seven newspapers with a combined circulation of nearly twelve million (Siff, 2018).</p>
+      <p>Wasson left the village's name out. It made no difference. Two months after publication he wrote that mushrooms were being "offered to us by all and sundry as we went along the street"; by 1960 an English-language paper in Mexico City was advertising mushroom tour packages, and Timothy Leary took his first psychedelic dose that year on mushrooms bought from a woman at a village market. The cost fell on Sabina. Her home was burned, she was accused of selling marijuana and briefly jailed, and in 1970 a visiting anthropologist found her impoverished and in rags. Wasson, writing in the <i>New York Times</i> that same year, called Huautla "a true mecca for hippies, psychopaths, adventurers, pseudo-research workers", and conceded: "what I have done gives me nightmares: I have unleashed on lovely Huautla a torrent of commercial exploitation of the vilest kind" (Siff, 2018). Sabina died in 1985, aged 91.</p>
+      <p>I start here because the question running through the rest of this essay is not new. A sacred practice became a commodity within three years of a magazine article, and the people who had kept it were not the people who profited. When Australia rescheduled psilocybin in 2023, the same question arrived with a regulator attached: a substance moves into a market, and someone has to decide who it is actually for.</p>
+      <p>The second half of that history is why the drug was illegal in the first place. The counterculture that the <i>Life</i> article helped produce was precisely what the 1971 UN Convention on Psychotropic Substances was reacting to, and psilocybin's prohibition was never a purely pharmacological judgement. Research stopped for forty years for reasons that were at least as cultural as they were scientific (Hall, 2022). That matters for the Australian argument, because advocates can quite fairly say that the evidence base is thin partly <i>because</i> of the ban. It does not follow that the ban should be lifted before the evidence arrives, but it does mean the two sides are not arguing about the same thing.</p>
+
       <h2 class="rev">What the drug does, and what the trials show</h2>
       <p>Psilocybin was first isolated in 1958 by Albert Hofmann and colleagues (Hofmann et al., 1958), then stalled for decades by its classification as a prohibited substance (US Congress, 1970; Hall, 2022). Interest has returned because of its possible use in depression, PTSD, OCD and anorexia nervosa (Rough, Garratt and Sutherland, 2023).</p>
       <p>Once swallowed, psilocybin is converted in the body into psilocin, which partially activates serotonin receptors, changing mood, perception and thinking (Lowe et al., 2021). Studies suggest it encourages the growth of new neurons and connections in the hippocampus, a region central to memory and emotion, increasing the brain's capacity to rewire itself (Calder and Hasler, 2023). In mice, that appears to help extinguish fear responses, a core problem in PTSD, though whether this carries across to people is still unclear (Du et al., 2023).</p>
@@ -97,6 +114,14 @@
 
 <svg class="divider" viewBox="0 0 360 40" aria-hidden="true"><line x1="0" y1="30" x2="135" y2="30" stroke="currentColor" stroke-width="1.5" opacity=".4"/><line x1="225" y1="30" x2="360" y2="30" stroke="currentColor" stroke-width="1.5" opacity=".4"/><g transform="translate(180,30)"><g transform="translate(-28,0) scale(0.75)"><g class="cap-sway"><path d="M0,0 h7 v22 q0,6 -3.5,6 T0,22 Z" fill="currentColor" opacity=".55"/><path d="M-20,2 Q-20,-20 3.5,-20 T27,2 Q14,8 3.5,8 T-20,2 Z" fill="currentColor"/><circle cx="-8" cy="-6" r="3.2" fill="var(--bg)" opacity=".75"/><circle cx="6" cy="-11" r="2.4" fill="var(--bg)" opacity=".75"/><circle cx="15" cy="-3" r="2" fill="var(--bg)" opacity=".75"/></g></g><g transform="translate(0,0) scale(1.0)"><g class="cap-sway b"><path d="M0,0 h7 v22 q0,6 -3.5,6 T0,22 Z" fill="currentColor" opacity=".55"/><path d="M-20,2 Q-20,-20 3.5,-20 T27,2 Q14,8 3.5,8 T-20,2 Z" fill="currentColor"/><circle cx="-8" cy="-6" r="3.2" fill="var(--bg)" opacity=".75"/><circle cx="6" cy="-11" r="2.4" fill="var(--bg)" opacity=".75"/><circle cx="15" cy="-3" r="2" fill="var(--bg)" opacity=".75"/></g></g><g transform="translate(28,0) scale(0.75)"><g class="cap-sway c"><path d="M0,0 h7 v22 q0,6 -3.5,6 T0,22 Z" fill="currentColor" opacity=".55"/><path d="M-20,2 Q-20,-20 3.5,-20 T27,2 Q14,8 3.5,8 T-20,2 Z" fill="currentColor"/><circle cx="-8" cy="-6" r="3.2" fill="var(--bg)" opacity=".75"/><circle cx="6" cy="-11" r="2.4" fill="var(--bg)" opacity=".75"/><circle cx="15" cy="-3" r="2" fill="var(--bg)" opacity=".75"/></g></g></g></svg>
       <h2 class="rev">Legal, but barely available</h2>
+      <p>It helps to be precise about what the TGA did and did not do, because the headlines got this wrong in both directions. It did not approve a medicine. There is still no psilocybin product on the Australian Register of Therapeutic Goods. What changed was the classification: psilocybin moved out of Schedule 9, the prohibited category, into Schedule 8, controlled drugs, for two indications only, and only in the hands of a psychiatrist who has cleared the gates below. For every other purpose it remains Schedule 9.</p>
+      <div class="gate rev">
+        <div><b>1. A psychiatrist</b> applies, having been approved by a human research ethics committee.</div>
+        <div><b>2. The TGA</b> authorises that psychiatrist, under the Authorised Prescriber Scheme, for that indication.</div>
+        <div><b>3. The indication</b> must be treatment-resistant depression (psilocybin) or PTSD (MDMA). Nothing else.</div>
+        <div><b>4. The product</b> is sourced unapproved, because none is registered, so quality and dose vary.</div>
+        <div><b>5. The patient</b> pays, at an estimated A$20,000&ndash;30,000, with no public subsidy.</div>
+      </div>
       <p>Three things stand between the change in the law and a patient actually getting treated.</p>
       <p>First, the treatment is demanding. Each prescription needs approval, sessions run face to face for six hours or more with constant supervision, and they need a suitable setting, which most existing mental health facilities don't have. Only a small number of psychiatrists are authorised, which pushes the treatment into private clinics rather than public hospitals (RANZCP, no date). Estimates put the cost at A$20,000 to A$30,000 per patient, out of reach without funding or insurance (Monash University, 2023).</p>
       <p>Second, there is no approved standardised product. No psilocybin medicine is listed on the Australian Register of Therapeutic Goods, so prescribers rely on unapproved sources of potentially variable quality, and clinicians have to navigate unclear legal and ethical ground while giving an unregulated treatment (Pilecki et al., 2021; TGA, 2023).</p>
@@ -104,6 +129,57 @@
 
       <p class="pull rev">The law changed, and what it produced was a treatment that is legal, supervised, six hours long and priced like a car.<span>What access actually looks like in 2026</span></p>
 <svg class="divider" viewBox="0 0 360 40" aria-hidden="true"><line x1="0" y1="30" x2="135" y2="30" stroke="currentColor" stroke-width="1.5" opacity=".4"/><line x1="225" y1="30" x2="360" y2="30" stroke="currentColor" stroke-width="1.5" opacity=".4"/><g transform="translate(180,30)"><g transform="translate(-28,0) scale(0.75)"><g class="cap-sway"><path d="M0,0 h7 v22 q0,6 -3.5,6 T0,22 Z" fill="currentColor" opacity=".55"/><path d="M-20,2 Q-20,-20 3.5,-20 T27,2 Q14,8 3.5,8 T-20,2 Z" fill="currentColor"/><circle cx="-8" cy="-6" r="3.2" fill="var(--bg)" opacity=".75"/><circle cx="6" cy="-11" r="2.4" fill="var(--bg)" opacity=".75"/><circle cx="15" cy="-3" r="2" fill="var(--bg)" opacity=".75"/></g></g><g transform="translate(0,0) scale(1.0)"><g class="cap-sway b"><path d="M0,0 h7 v22 q0,6 -3.5,6 T0,22 Z" fill="currentColor" opacity=".55"/><path d="M-20,2 Q-20,-20 3.5,-20 T27,2 Q14,8 3.5,8 T-20,2 Z" fill="currentColor"/><circle cx="-8" cy="-6" r="3.2" fill="var(--bg)" opacity=".75"/><circle cx="6" cy="-11" r="2.4" fill="var(--bg)" opacity=".75"/><circle cx="15" cy="-3" r="2" fill="var(--bg)" opacity=".75"/></g></g><g transform="translate(28,0) scale(0.75)"><g class="cap-sway c"><path d="M0,0 h7 v22 q0,6 -3.5,6 T0,22 Z" fill="currentColor" opacity=".55"/><path d="M-20,2 Q-20,-20 3.5,-20 T27,2 Q14,8 3.5,8 T-20,2 Z" fill="currentColor"/><circle cx="-8" cy="-6" r="3.2" fill="var(--bg)" opacity=".75"/><circle cx="6" cy="-11" r="2.4" fill="var(--bg)" opacity=".75"/><circle cx="15" cy="-3" r="2" fill="var(--bg)" opacity=".75"/></g></g></g></svg>
+      <figure class="tl rev" aria-labelledby="tlT">
+        <h3>How a prohibited substance became a prescription</h3>
+        <p class="sub">Dates from the TGA's own decisions and notices, and from the ABC's reporting on the FOI material.</p>
+        <svg viewBox="0 0 760 230" role="img" aria-labelledby="tlT tlD" class="tl-svg">
+        <title id="tlT">Timeline of the Australian psilocybin decision</title>
+        <desc id="tlD">A horizontal timeline with seven points: 1958, psilocybin isolated; 1971, prohibited under the UN Convention on Psychotropic Substances; June 2022, the TGA expert committee still strongly opposed down-scheduling; October 2022, an interim decision keeping both drugs prohibited; November to December 2022, more than three thousand submissions, the Nutt tour and a talk to 130 TGA staff; 3 February 2023, the final decision reverses the interim one; 1 July 2023, authorised psychiatrists may prescribe.</desc>
+        <line x1="66" y1="96" x2="694" y2="96" class="tl-line"/>
+        <circle cx="66" cy="96" r="7" class="tl-dot"/>
+        <text x="0" y="74" text-anchor="start" class="tl-date">1958</text>
+        <text x="0" y="19" text-anchor="start" class="tl-txt">Psilocybin</text>
+        <text x="0" y="32" text-anchor="start" class="tl-txt">isolated by</text>
+        <text x="0" y="45" text-anchor="start" class="tl-txt">Hofmann and</text>
+        <text x="0" y="58" text-anchor="start" class="tl-txt">colleagues</text>
+        <circle cx="171" cy="96" r="7" class="tl-dot"/>
+        <text x="171" y="126" text-anchor="middle" class="tl-date">1971</text>
+        <text x="171" y="142" text-anchor="middle" class="tl-txt">UN Convention on</text>
+        <text x="171" y="155" text-anchor="middle" class="tl-txt">Psychotropic</text>
+        <text x="171" y="168" text-anchor="middle" class="tl-txt">Substances;</text>
+        <text x="171" y="181" text-anchor="middle" class="tl-txt">prohibited</text>
+        <text x="171" y="194" text-anchor="middle" class="tl-txt">worldwide</text>
+        <circle cx="275" cy="96" r="7" class="tl-dot"/>
+        <text x="275" y="74" text-anchor="middle" class="tl-date">Jun 2022</text>
+        <text x="275" y="6" text-anchor="middle" class="tl-txt">TGA expert</text>
+        <text x="275" y="19" text-anchor="middle" class="tl-txt">committee: “still</text>
+        <text x="275" y="32" text-anchor="middle" class="tl-txt">strongly opposed</text>
+        <text x="275" y="45" text-anchor="middle" class="tl-txt">the</text>
+        <text x="275" y="58" text-anchor="middle" class="tl-txt">down-scheduling”</text>
+        <circle cx="380" cy="96" r="7" class="tl-dot"/>
+        <text x="380" y="126" text-anchor="middle" class="tl-date">Oct 2022</text>
+        <text x="380" y="142" text-anchor="middle" class="tl-txt">Interim decision:</text>
+        <text x="380" y="155" text-anchor="middle" class="tl-txt">both drugs stay</text>
+        <text x="380" y="168" text-anchor="middle" class="tl-txt">prohibited</text>
+        <circle cx="485" cy="96" r="7" class="tl-dot"/>
+        <text x="485" y="74" text-anchor="middle" class="tl-date">Nov–Dec 2022</text>
+        <text x="485" y="19" text-anchor="middle" class="tl-txt">3,000+</text>
+        <text x="485" y="32" text-anchor="middle" class="tl-txt">submissions; Nutt</text>
+        <text x="485" y="45" text-anchor="middle" class="tl-txt">tour; talk to 130</text>
+        <text x="485" y="58" text-anchor="middle" class="tl-txt">TGA staff</text>
+        <circle cx="589" cy="96" r="7" class="tl-dot"/>
+        <text x="589" y="126" text-anchor="middle" class="tl-date">3 Feb 2023</text>
+        <text x="589" y="142" text-anchor="middle" class="tl-txt">Final decision</text>
+        <text x="589" y="155" text-anchor="middle" class="tl-txt">reverses the</text>
+        <text x="589" y="168" text-anchor="middle" class="tl-txt">interim one</text>
+        <circle cx="694" cy="96" r="7" class="tl-dot"/>
+        <text x="760" y="74" text-anchor="end" class="tl-date">1 Jul 2023</text>
+        <text x="760" y="32" text-anchor="end" class="tl-txt">Authorised</text>
+        <text x="760" y="45" text-anchor="end" class="tl-txt">psychiatrists may</text>
+        <text x="760" y="58" text-anchor="end" class="tl-txt">prescribe</text>
+        </svg>
+      </figure>
+
       <h2 class="rev">The roadshow</h2>
       <p>The lobbying charge is worth taking seriously, because the campaign behind the change is a matter of public record. Mind Medicine Australia was founded in 2018 by the opera singer Tania de Jong and her husband Peter Hunt, a former investment banker, after a psychedelic therapy session in Amsterdam that they describe as life-changing. Its board has included a former Coalition trade minister (Blau and Thompson, 2023).</p>
       <p>Their first application to reschedule was rejected. When a second, narrower one went to the TGA's expert advisory committee in June 2022, minutes later released under freedom of information record that the committee "still strongly opposed the down-scheduling", and that "there was little additional evidence presented in this application" (Blau and Thompson, 2023). In October 2022 the TGA's delegate issued an interim decision keeping both drugs prohibited.</p>
@@ -154,6 +230,7 @@
         <li>Pilecki, B. et al. (2021) Ethical and legal issues in psychedelic harm reduction and integration therapy. <i>Harm Reduction Journal</i>. 18 (1), 40. <a href="https://doi.org/10.1186/s12954-021-00489-1">Link</a></li>
         <li>RANZCP (no date) <i>Psychedelics FAQs</i>. Royal Australian &amp; New Zealand College of Psychiatrists. <a href="https://www.ranzcp.org/clinical-guidelines-publications/in-focus-topics/psychedelics/psychedelics-faqs">Link</a></li>
         <li>Rough, E., Garratt, K. and Sutherland, N. (2023) <i>Debate on access to psilocybin treatments</i>. House of Commons Library. <a href="https://commonslibrary.parliament.uk/research-briefings/cdp-2023-0108/">Link</a></li>
+        <li>Siff, S. (2018) R. Gordon Wasson and the publicity campaign to introduce magic mushrooms to mid-century America. <i>Revue fran&ccedil;aise d'&eacute;tudes am&eacute;ricaines</i>, 156, pp. 90&ndash;104.</li>
         <li>Simons, P. (2023) <i>In advancing psychedelics, Australian drug regulator ignored the report of its own researchers</i>. Mad in America. <a href="https://www.madinamerica.com/2023/11/psychedelics-australia-ignored-researchers/">Link</a></li>
         <li>Stringer, H. (2024) <i>The emergence of psychedelics as medicine</i>. American Psychological Association. <a href="https://www.apa.org/monitor/2024/06/psychedelics-as-medicine">Link</a></li>
         <li>TGA (2023) <i>Change to classification of psilocybin and MDMA to enable prescribing by authorised psychiatrists</i>. Therapeutic Goods Administration. <a href="https://www.tga.gov.au/news/media-releases/change-classification-psilocybin-and-mdma-enable-prescribing-authorised-psychiatrists">Link</a></li>
