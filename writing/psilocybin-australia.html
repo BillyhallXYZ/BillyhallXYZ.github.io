@@ -49,6 +49,9 @@
   .tl-dot{fill:var(--acc)}
   .tl-date{font:700 12px Inter,system-ui,sans-serif;fill:var(--ink)}
   .tl-txt{font:11px Inter,system-ui,sans-serif;fill:var(--mute)}
+  .tbl{border-collapse:collapse;width:100%;font:14px/1.4 Inter,system-ui,sans-serif;margin:18px 0}
+  .tbl th,.tbl td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--rule)}
+  .tbl th{font-weight:700;border-bottom:2px solid var(--ink)}
   .gate{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
   .gate div{border:2px solid var(--acc);border-radius:8px;padding:12px 14px;font:14px/1.4 Inter,system-ui,sans-serif}
   .gate b{display:block;font-size:15px;margin-bottom:3px}
@@ -115,6 +118,16 @@
 <svg class="divider" viewBox="0 0 360 40" aria-hidden="true"><line x1="0" y1="30" x2="135" y2="30" stroke="currentColor" stroke-width="1.5" opacity=".4"/><line x1="225" y1="30" x2="360" y2="30" stroke="currentColor" stroke-width="1.5" opacity=".4"/><g transform="translate(180,30)"><g transform="translate(-28,0) scale(0.75)"><g class="cap-sway"><path d="M0,0 h7 v22 q0,6 -3.5,6 T0,22 Z" fill="currentColor" opacity=".55"/><path d="M-20,2 Q-20,-20 3.5,-20 T27,2 Q14,8 3.5,8 T-20,2 Z" fill="currentColor"/><circle cx="-8" cy="-6" r="3.2" fill="var(--bg)" opacity=".75"/><circle cx="6" cy="-11" r="2.4" fill="var(--bg)" opacity=".75"/><circle cx="15" cy="-3" r="2" fill="var(--bg)" opacity=".75"/></g></g><g transform="translate(0,0) scale(1.0)"><g class="cap-sway b"><path d="M0,0 h7 v22 q0,6 -3.5,6 T0,22 Z" fill="currentColor" opacity=".55"/><path d="M-20,2 Q-20,-20 3.5,-20 T27,2 Q14,8 3.5,8 T-20,2 Z" fill="currentColor"/><circle cx="-8" cy="-6" r="3.2" fill="var(--bg)" opacity=".75"/><circle cx="6" cy="-11" r="2.4" fill="var(--bg)" opacity=".75"/><circle cx="15" cy="-3" r="2" fill="var(--bg)" opacity=".75"/></g></g><g transform="translate(28,0) scale(0.75)"><g class="cap-sway c"><path d="M0,0 h7 v22 q0,6 -3.5,6 T0,22 Z" fill="currentColor" opacity=".55"/><path d="M-20,2 Q-20,-20 3.5,-20 T27,2 Q14,8 3.5,8 T-20,2 Z" fill="currentColor"/><circle cx="-8" cy="-6" r="3.2" fill="var(--bg)" opacity=".75"/><circle cx="6" cy="-11" r="2.4" fill="var(--bg)" opacity=".75"/><circle cx="15" cy="-3" r="2" fill="var(--bg)" opacity=".75"/></g></g></g></svg>
       <h2 class="rev">Legal, but barely available</h2>
       <p>It helps to be precise about what the TGA did and did not do, because the headlines got this wrong in both directions. It did not approve a medicine. There is still no psilocybin product on the Australian Register of Therapeutic Goods. What changed was the classification: psilocybin moved out of Schedule 9, the prohibited category, into Schedule 8, controlled drugs, for two indications only, and only in the hands of a psychiatrist who has cleared the gates below. For every other purpose it remains Schedule 9.</p>
+      <table class="tbl rev"><caption style="text-align:left;font:600 14px Inter,system-ui,sans-serif;padding-bottom:6px">Where psilocybin sits in Australia's Poisons Standard</caption>
+        <thead><tr><th>Schedule</th><th>What it means</th></tr></thead>
+        <tbody>
+          <tr><td>2</td><td>Pharmacy medicine</td></tr>
+          <tr><td>3</td><td>Pharmacist-only medicine</td></tr>
+          <tr><td>4</td><td>Prescription-only medicine</td></tr>
+          <tr><td><b>8</b></td><td><b>Controlled drug &mdash; where psilocybin now sits, for two indications only</b></td></tr>
+          <tr><td>9</td><td>Prohibited substance &mdash; where it sat before, and still sits for every other purpose</td></tr>
+        </tbody>
+      </table>
       <div class="gate rev">
         <div><b>1. A psychiatrist</b> applies, having been approved by a human research ethics committee.</div>
         <div><b>2. The TGA</b> authorises that psychiatrist, under the Authorised Prescriber Scheme, for that indication.</div>
