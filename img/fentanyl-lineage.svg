@@ -366,8 +366,8 @@ L 171.4 126.8
 ' fill='#0000FF'/></g>
 <text x="1000.0" y="332" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="19" font-weight="700" fill="#1b1512">Fentanyl</text>
 <text x="1000.0" y="356" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="16" fill="#6b6360">1960</text>
-<g stroke="#d4231c" stroke-width="3" fill="none"><path d="M375,175 h40"/><path d="M407,168 l10,7 l-10,7" stroke-linejoin="round"/></g>
-<g stroke="#d4231c" stroke-width="3" fill="none"><path d="M775,175 h40"/><path d="M807,168 l10,7 l-10,7" stroke-linejoin="round"/></g>
-<text x="400" y="156" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" fill="#d4231c">lengthen</text>
-<text x="800" y="156" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" fill="#d4231c">swap</text>
+<g stroke="#5b3df5" stroke-width="3" fill="none"><path d="M375,175 h40"/><path d="M407,168 l10,7 l-10,7" stroke-linejoin="round"/></g>
+<g stroke="#5b3df5" stroke-width="3" fill="none"><path d="M775,175 h40"/><path d="M807,168 l10,7 l-10,7" stroke-linejoin="round"/></g>
+<text x="400" y="156" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" fill="#5b3df5">lengthen</text>
+<text x="800" y="156" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" fill="#5b3df5">swap</text>
 </svg>

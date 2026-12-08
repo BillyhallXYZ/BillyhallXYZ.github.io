@@ -343,7 +343,7 @@ L 210.1 167.0
 <text x="240" y="422" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#6b6360">1957 &#183; about 25&#215; morphine</text>
 <text x="860" y="422" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#6b6360">1960 &#183; about 100&#215; morphine</text>
 <g stroke="#1b1512" stroke-width="3" fill="none"><path d="M496,240 h112"/><path d="M598,232 l12,8 l-12,8" stroke-linejoin="round"/></g>
-<text x="552" y="214" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="600" fill="#d4231c">swap the group</text>
+<text x="552" y="214" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="600" fill="#5b3df5">swap the group</text>
 <text x="552" y="282" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="600" fill="#2b7f78">shorten the chain</text>
 <rect x="40" y="440" width="16" height="16" rx="3" fill="#fbccc7"/>
 <text x="64" y="453" font-family="Inter,system-ui,sans-serif" font-size="14" fill="#6b6360">ester and ring phenyl, replaced by an anilide</text>

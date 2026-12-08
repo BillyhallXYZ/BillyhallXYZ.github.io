@@ -3,8 +3,8 @@
 <desc id="odyDesc">A frieze in the style of an ancient Greek vase: a laboratory temple on the left, a ship crossing a stylised sea in the centre carrying a molecule on its sail, and robed figures on the rocks to the right holding out cups and coins, with poppies growing along the shore.</desc>
 <defs>
   <pattern id="meander" width="48" height="24" patternUnits="userSpaceOnUse">
-    <path d="M2,22 V6 H26 V18 H14 V12 H20" fill="none" stroke="#d4231c" stroke-width="3" stroke-linecap="square"/>
-    <path d="M26,22 H46 V2" fill="none" stroke="#d4231c" stroke-width="3" stroke-linecap="square"/>
+    <path d="M2,22 V6 H26 V18 H14 V12 H20" fill="none" stroke="#5b3df5" stroke-width="3" stroke-linecap="square"/>
+    <path d="M26,22 H46 V2" fill="none" stroke="#5b3df5" stroke-width="3" stroke-linecap="square"/>
   </pattern>
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#f6ece4"/><stop offset="1" stop-color="#eadbcd"/>
@@ -17,8 +17,8 @@
 <rect x="0" y="434" width="1200" height="26" fill="url(#meander)" opacity=".85"/>
 
 <!-- sun disc -->
-<circle cx="600" cy="120" r="62" fill="#d4231c" opacity=".12"/>
-<circle cx="600" cy="120" r="62" fill="none" stroke="#d4231c" stroke-width="2" opacity=".5"/>
+<circle cx="600" cy="120" r="62" fill="#5b3df5" opacity=".12"/>
+<circle cx="600" cy="120" r="62" fill="none" stroke="#5b3df5" stroke-width="2" opacity=".5"/>
 
 <!-- left: the laboratory as temple -->
 <g fill="#1b1512">
@@ -35,7 +35,7 @@
 <!-- flask in the temple -->
 <g transform="translate(185,258)">
   <path d="M-10,-30 h20 v16 l16 30 a18,18 0 0 1 -16,26 h-20 a18,18 0 0 1 -16,-26 l16,-30 z" fill="#f6ece4" stroke="#1b1512" stroke-width="3"/>
-  <path d="M-19,20 a18,18 0 0 0 15,22 h18 a18,18 0 0 0 15,-22 z" fill="#d4231c" opacity=".8"/>
+  <path d="M-19,20 a18,18 0 0 0 15,22 h18 a18,18 0 0 0 15,-22 z" fill="#5b3df5" opacity=".8"/>
   <circle class="bub" cx="-4" cy="14" r="3" fill="#f6ece4" opacity=".9"/>
   <circle class="bub b2" cx="7" cy="20" r="2.2" fill="#f6ece4" opacity=".9"/>
 </g>
@@ -47,7 +47,7 @@
     <path d="M-200,334 q25,-14 50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0"/>
     <path d="M-200,392 q25,-14 50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0"/>
   </g>
-  <g class="wave w2" stroke="#d4231c" stroke-width="4" fill="none" opacity=".45">
+  <g class="wave w2" stroke="#5b3df5" stroke-width="4" fill="none" opacity=".45">
     <path d="M-200,350 q25,-14 50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0"/>
     <path d="M-200,392 q25,-14 50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0 t50,0"/>
   </g>
@@ -59,16 +59,16 @@
     <!-- sail bearing a stylised molecule -->
     <path d="M0,-6 V-112" stroke="#1b1512" stroke-width="5"/>
     <path d="M4,-108 C70,-86 86,-46 80,-8 L4,-8 Z" fill="#f6ece4" stroke="#1b1512" stroke-width="4"/>
-    <g stroke="#d4231c" stroke-width="3" fill="none" transform="translate(30,-62) scale(.95)">
+    <g stroke="#5b3df5" stroke-width="3" fill="none" transform="translate(30,-62) scale(.95)">
       <path d="M0,0 l13,-7 l13,7 l0,15 l-13,7 l-13,-7 z"/>
       <path d="M26,0 l12,-7"/>
-      <circle cx="42" cy="-9" r="4" fill="#d4231c"/>
+      <circle cx="42" cy="-9" r="4" fill="#5b3df5"/>
       <path d="M0,15 l-12,7"/>
-      <circle cx="-16" cy="24" r="4" fill="#d4231c"/>
+      <circle cx="-16" cy="24" r="4" fill="#5b3df5"/>
     </g>
     <!-- hull -->
     <path d="M-86,-6 h176 l-26,44 h-124 z" fill="#1b1512"/>
-    <path d="M-86,-6 h176" stroke="#d4231c" stroke-width="5"/>
+    <path d="M-86,-6 h176" stroke="#5b3df5" stroke-width="5"/>
     <g fill="#f6ece4">
       <circle cx="-56" cy="10" r="5"/><circle cx="-28" cy="10" r="5"/>
       <circle cx="0" cy="10" r="5"/><circle cx="28" cy="10" r="5"/><circle cx="56" cy="10" r="5"/>
@@ -86,7 +86,7 @@
     <circle cx="0" cy="0" r="13"/>
     <path d="M-16,16 q16,-8 32,0 l10,74 h-52 z"/>
     <path d="M14,30 q26,4 34,-8" stroke="#1b1512" stroke-width="7" fill="none" stroke-linecap="round"/>
-    <path d="M44,14 h22 l-5,14 h-12 z" fill="#d4231c"/>
+    <path d="M44,14 h22 l-5,14 h-12 z" fill="#5b3df5"/>
   </g>
   <!-- figure two: spills coins -->
   <g transform="translate(1108,226)">
@@ -94,10 +94,10 @@
     <path d="M-16,16 q16,-8 32,0 l10,70 h-52 z"/>
     <path d="M-14,28 q-24,6 -30,-6" stroke="#1b1512" stroke-width="7" fill="none" stroke-linecap="round"/>
   </g>
-  <g fill="#d4231c">
+  <g fill="#5b3df5">
     <circle class="coin" cx="-0" cy="0" r="0" transform="translate(1064,232)"/>
   </g>
-  <g fill="#d4231c" opacity=".95">
+  <g fill="#5b3df5" opacity=".95">
     <circle cx="1064" cy="236" r="6"/><circle cx="1050" cy="258" r="5"/>
     <circle cx="1070" cy="268" r="4"/><circle cx="1044" cy="284" r="6"/><circle cx="1066" cy="296" r="5"/>
   </g>
@@ -105,10 +105,10 @@
 
 <!-- poppies along the shore -->
 <g>
-  <g transform="translate(330,312)"><path d="M0,0 V-40" stroke="#1b1512" stroke-width="3"/><circle cy="-46" r="13" fill="#d4231c"/><circle cy="-46" r="4" fill="#1b1512"/></g>
-  <g transform="translate(366,312)"><path d="M0,0 V-26" stroke="#1b1512" stroke-width="3"/><circle cy="-31" r="9" fill="#d4231c" opacity=".8"/></g>
-  <g transform="translate(846,312)"><path d="M0,0 V-34" stroke="#1b1512" stroke-width="3"/><circle cy="-40" r="12" fill="#d4231c"/><circle cy="-40" r="4" fill="#1b1512"/></g>
-  <g transform="translate(878,312)"><path d="M0,0 V-22" stroke="#1b1512" stroke-width="3"/><circle cy="-27" r="8" fill="#d4231c" opacity=".8"/></g>
+  <g transform="translate(330,312)"><path d="M0,0 V-40" stroke="#1b1512" stroke-width="3"/><circle cy="-46" r="13" fill="#5b3df5"/><circle cy="-46" r="4" fill="#1b1512"/></g>
+  <g transform="translate(366,312)"><path d="M0,0 V-26" stroke="#1b1512" stroke-width="3"/><circle cy="-31" r="9" fill="#5b3df5" opacity=".8"/></g>
+  <g transform="translate(846,312)"><path d="M0,0 V-34" stroke="#1b1512" stroke-width="3"/><circle cy="-40" r="12" fill="#5b3df5"/><circle cy="-40" r="4" fill="#1b1512"/></g>
+  <g transform="translate(878,312)"><path d="M0,0 V-22" stroke="#1b1512" stroke-width="3"/><circle cy="-27" r="8" fill="#5b3df5" opacity=".8"/></g>
 </g>
 
 <rect x="0" y="312" width="1200" height="6" fill="#1b1512" opacity=".5"/>
