@@ -333,3 +333,6 @@ a.book-a:hover .book-in b,a.book-a:focus-visible .book-in b{color:var(--redink)}
 .cs .ph i{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px;border-radius:50%;background:rgba(255,255,255,.95)}
 .cs .ph i::after{content:"";position:absolute;left:34px;top:26px;border-left:24px solid var(--red);border-top:16px solid transparent;border-bottom:16px solid transparent}
 #done .cs .ct>span:not(.kicker){display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.cs .ph.wm{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(circle at 50% 45%,rgba(43,166,150,.35),transparent 60%),linear-gradient(160deg,#123b36,#0b2421);color:#fff}
+.cs .ph.wm b{font:700 clamp(44px,6vw,84px)/1 Inter,system-ui,sans-serif;letter-spacing:-.03em}
+.cs .ph.wm small{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#7fd3c6}
