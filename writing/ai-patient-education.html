@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Would you rather hear it from ChatGPT? · Billy Hall</title>
+<meta name="claude:search" content="A research write-up on a portfolio website: a UCL undergraduate dissertation testing ChatGPT against doctors' answers to patient questions about lung nodules and robotic bronchoscopy, rated by specialists and ranked blind by 93 members of the public. Also known as a dissertation summary, research project or study write-up.">
+<meta name="description" content="My UCL dissertation: specialists rated ChatGPT's answers to patient questions about lung nodules, then 93 people ranked them blind against doctors' answers. By Billy Hall.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Would you rather hear it from ChatGPT?">
+<meta property="og:description" content="Most people said they trust doctors most. Shown blind, they picked ChatGPT's answers more often. My UCL dissertation. By Billy Hall.">
+<meta property="og:image" content="https://billyhallxyz.github.io/img/sz-ai-doctor.jpg">
+<meta property="og:url" content="https://billyhallxyz.github.io/writing/ai-patient-education.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<style>
+  .art{--acc:light-dark(#0e6b6b,#5cc9c0)}
+  .body h2{color:var(--acc)}
+  .body>p:first-of-type::first-letter{color:var(--acc)}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0;font-family:Inter,system-ui,sans-serif}
+  .stats div{border-top:3px solid var(--acc);padding-top:10px}
+  .stats b{display:block;font-family:Anton,Impact,sans-serif;font-size:clamp(28px,4.4vw,40px);line-height:1;letter-spacing:.5px}
+  .stats span{display:block;font-size:13px;color:var(--mute);margin-top:6px;line-height:1.35}
+  @media(max-width:620px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .box{border:2px solid var(--acc);border-radius:8px;padding:16px 18px;margin:26px 0;font:16px/1.55 Inter,system-ui,sans-serif}
+  .box h3{font:700 13px/1.2 Inter,system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--acc);margin:0 0 8px}
+  .box p{margin:0 0 8px}.box p:last-child{margin:0}
+  .box ul{margin:0;padding-left:1.2em}.box li{margin-bottom:6px}
+  .chart{margin:30px 0;font-family:Inter,system-ui,sans-serif}
+  .chart h3{font:700 16px/1.3 Inter,system-ui,sans-serif;margin:0 0 4px}
+  .chart .sub{font-size:14px;color:var(--mute);margin:0 0 14px}
+  .bars{list-style:none;margin:0;padding:0}
+  .bars li{display:grid;grid-template-columns:minmax(120px,30%) 1fr;gap:10px;align-items:center;padding:5px 0}
+  .bars .lab{font-size:14px;line-height:1.25}
+  .bars .track{position:relative;height:24px;border-left:1px solid var(--rule)}
+  .bars .fill{height:100%;background:var(--acc);border-radius:0 4px 4px 0;min-width:2px}
+  .bars .fill.muted{background:light-dark(#9bb8b6,#3d6663)}
+  .bars .val{position:absolute;top:50%;transform:translateY(-50%);font-size:13px;font-weight:700;padding-left:6px;white-space:nowrap}
+  .bars li:hover .fill,.bars li:focus-within .fill{filter:brightness(1.15)}
+  .chart .src{font-size:13px;color:var(--mute);margin-top:10px}
+  .tbl{border-collapse:collapse;width:100%;font:14px/1.4 Inter,system-ui,sans-serif;margin:18px 0}
+  .tbl caption{text-align:left;font:600 14px Inter,system-ui,sans-serif;padding-bottom:6px}
+  .tbl th,.tbl td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--rule)}
+  .tbl th{font-weight:700;border-bottom:2px solid var(--ink)}
+  .tbl .n{text-align:right;font-variant-numeric:tabular-nums}
+  .pull{margin:34px 0;padding:0 0 0 20px;border-left:4px solid var(--acc);font-family:Anton,Impact,sans-serif;font-size:clamp(24px,3.4vw,34px);line-height:1.15;letter-spacing:.3px}
+  .pull span{display:block;font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:600;letter-spacing:0;color:var(--mute);margin-top:10px}
+  .rev{opacity:1}
+  @media(prefers-reduced-motion:no-preference){
+    .rev{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+    .rev.in{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+<div class="prog" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Main">
+  <a class="me" href="../index.html">Billy Hall</a>
+  <ul>
+    <li><a href="../writing.html" aria-current="page">Writing</a></li>
+    <li><a href="../film.html">Film</a></li>
+    <li><a href="../notes.html">Notes and talks</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<article class="band">
+  <div class="art">
+    <p class="kicker">Research · UCL dissertation</p>
+    <h1>Would you rather hear it from ChatGPT?</h1>
+    <p class="stand">For my final-year research project at UCL I took seven questions that patients ask before a lung biopsy, got answers from doctors and from ChatGPT, and asked specialists and the public to judge them. Most people said they trust doctors most. Shown the answers blind, they picked ChatGPT's more often.</p>
+    <p class="by">By Billy Hall · BSc Applied Medical Sciences, UCL, 2025 · <span id="rt">6 min read</span></p>
+
+    <figure class="hero-fig">
+      <img src="../img/sz-ai-doctor.jpg" alt="An AI doctor kiosk and a generative AI screen on display" width="1400" height="933" style="object-fit:cover;object-position:78% center;max-height:420px;width:100%">
+      <figcaption class="cap">An AI doctor kiosk on a study trip to Shenzhen. My project asked a smaller question: can a chatbot explain one procedure well enough?</figcaption>
+    </figure>
+
+    <div class="body">
+      <div class="box rev">
+        <h3>Abstract</h3>
+        <p>Large language models such as ChatGPT are being explored for patient education, but the evidence is still thin. I tested ChatGPT's answers to seven frequently asked questions about pulmonary nodules and robotic bronchoscopy. Five specialist physicians rated the AI answers on accuracy, comprehensiveness, use of jargon, empathy and suitability for patients; every answer passed a preset quality threshold (mean score of 3 or more out of 5), with the highest scores for accuracy and comprehensiveness. In a blinded online survey, 93 members of the public ranked anonymised answers from three sources: expert physicians, standard ChatGPT, and a version of ChatGPT I customised for patient communication. Standard ChatGPT was most often preferred overall (38%), then the custom model (25%) and the physicians (19%). Physician ratings and public preferences did not line up, which suggests experts and lay readers value different things in an explanation. AI could support patient education alongside clinicians, with clinical oversight and patients involved in designing the tools.</p>
+      </div>
+
+      <div class="box rev">
+        <h3>In plain words</h3>
+        <ul>
+          <li>Small spots on the lung, called nodules, often turn up on scans. Most are harmless, but some need a biopsy, and a newer way to take one is with a robot-guided camera tube (robotic bronchoscopy).</li>
+          <li>Waiting for that procedure is stressful, and a lot of people now look for answers online, including on ChatGPT.</li>
+          <li>I wanted to know whether ChatGPT's answers were good enough, and whether people would actually prefer them to a doctor's.</li>
+          <li>Lung specialists said the AI answers were accurate and thorough, but less warm than they could be.</li>
+          <li>When members of the public didn't know who wrote what, ChatGPT's answers came out on top more often than the doctors'.</li>
+          <li>That doesn't mean chatbots should replace doctors. It means they could take some of the routine explaining, if a clinician checks what they say.</li>
+        </ul>
+      </div>
+
+      <h2 class="rev">Why lung nodules</h2>
+      <p>Lung cancer is the most commonly diagnosed cancer in the world and the leading cause of cancer death, killing almost 400,000 people a year in Europe alone (Schmid-Bindert et al., 2022; Bray et al., 2024). Most patients are diagnosed late, so catching it early matters. Early lung cancers often show up as pulmonary nodules: small growths found on X-rays and CT scans. They appear in around 13% of people having routine CT scans and up to 33% of people in lung cancer screening (O'Dowd and Baldwin, 2023), yet only 1.5% of incidental nodules and up to 4% of screen-detected ones turn out to be cancer (Mazzone and Lam, 2022). To decide which nodules need a closer look, clinicians use validated risk models such as the Brock and Herder scores, which combine nodule size with the patient's own risk factors (NICE, 2022).</p>
+      <p>The ones that look risky need a biopsy. Traditional bronchoscopy struggles with small nodules at the edges of the lung, with diagnostic yields of 14 to 63%; robotic platforms reach 69 to 86% (Ho, Hedstrom and Murgu, 2023). For the patient, that is a procedure they have probably never heard of, arriving at a moment when they are already anxious. Uncertainty and poor understanding before bronchoscopy feed stress and anxiety (Brajer-Luftmann et al., 2021), and people go looking for answers. Studies have found ChatGPT can give accurate cancer information, close to official sources (Johnson et al., 2023), but also that it can reinforce misconceptions or leave out context, which is why medical oversight keeps coming up (Deiana et al., 2023). Done well, AI tools can help: an AI-enabled decision aid improved decision quality and patient satisfaction in a randomised trial in knee osteoarthritis (Jayakumar et al., 2021).</p>
+
+      <h2 class="rev">What I did</h2>
+      <p>The study had two surveys, both built in Qualtrics, and the analysis was done in Stata 17.</p>
+      <p><b>The questions.</b> I worked out seven frequently asked questions with a respiratory clinician who sees these patients, a non-medical reader who flagged what would confuse or worry people, and my own reading. They ranged from "Will the robotic bronchoscopy be painful?" to "Are all pulmonary nodules cancerous, or can they be benign?"</p>
+      <p><b>Three sets of answers.</b> Three respiratory physicians wrote answers, which I combined into one expert answer per question. I asked ChatGPT-4o the same questions, limited to 400 words ("native" ChatGPT). And I built a custom GPT, set up with patient-communication guidance (plain language, a warm tone, clear next steps) and a set of uploaded resources including the GMC's <i>Good Medical Practice</i> and British Thoracic Society guidance on pulmonary nodules.</p>
+      <p><b>The specialist check.</b> A separate group of five respiratory physicians rated the native ChatGPT answers on five-point Likert scales across five domains: accuracy, comprehensiveness, use of jargon, empathy and tone, and suitability for patients. Any answer averaging under 3 for accuracy would have been dropped before the public saw it. None was.</p>
+      <p><b>The blind test.</b> Members of the public, recruited through social media and lung cancer support communities, saw all three answers to each question without labels and ranked them from favourite to least favourite. I summed each person's ranks per source to find their overall preference, counting ties as "no clear preference", and used chi-square and Fisher's exact tests to look for links with age, experience of lung cancer and how people usually look for health information. Rankings and Likert ratings were treated as ordinal data, with significance set at 0.05. The study had UCL ethics approval, and responses were anonymous.</p>
+      <p>Piloting changed the survey a lot. My first version took friends and family about 30 minutes, so I cut it from ten questions to seven and swapped a fiddly drag-and-drop ranking for simple buttons.</p>
+
+      <h2 class="rev">What I found</h2>
+      <div class="stats rev">
+        <div><b>7 / 7</b><span>AI answers passed the specialists' quality bar</span></div>
+        <div><b>93</b><span>members of the public ranked the answers blind</span></div>
+        <div><b>58%</b><span>said a doctor was their preferred source of health information</span></div>
+        <div><b>19%</b><span>actually preferred the doctors' answers in the blind test</span></div>
+      </div>
+
+      <p><b>Specialists rated the AI answers as acceptable or better.</b> Average scores across the five domains ranged from 3.10 to 3.95 out of 5 per question, so none fell below the midpoint. Accuracy (4.20) and comprehensiveness (4.11) scored highest, empathy lowest (3.20). The answer to "Will it be painful?" scored lowest overall; "What exactly will be done to me?" scored highest. With only five raters, I didn't test differences between questions formally, and I found no significant link between a physician's experience and how they scored.</p>
+
+      <table class="tbl rev">
+        <caption>Specialist ratings of the native ChatGPT answers (mean out of 5, five physicians, all seven questions)</caption>
+        <thead><tr><th>Domain</th><th class="n">Mean</th></tr></thead>
+        <tbody>
+          <tr><td>Accuracy</td><td class="n">4.20</td></tr>
+          <tr><td>Comprehensiveness</td><td class="n">4.11</td></tr>
+          <tr><td>Use of jargon (clarity)</td><td class="n">3.68</td></tr>
+          <tr><td>Suitability for patients</td><td class="n">3.54</td></tr>
+          <tr><td>Empathy and tone</td><td class="n">3.20</td></tr>
+        </tbody>
+      </table>
+
+      <p><b>In the blind test, ChatGPT won most often.</b> Most people in the sample said they would rather get health information from a doctor (54 people, 58%), and only three named ChatGPT. But when the answers were unlabelled, the doctors' set was the least often preferred. Other studies have seen the same gap between what people say they trust and what they choose (Ayers et al., 2023; Moy et al., 2024), which suggests a good experience of AI-written content may build trust in it.</p>
+
+      <figure class="chart rev" aria-labelledby="c1t">
+        <h3 id="c1t">Overall preferred source of answers</h3>
+        <p class="sub">Based on each person's rankings across all seven questions (n = 93)</p>
+        <ul class="bars">
+          <li title="Native ChatGPT: 35 people (37.6%)"><span class="lab">ChatGPT (standard)</span><span class="track"><span class="fill" style="width:37.6%;display:block"></span><span class="val" style="left:37.6%">35 · 38%</span></span></li>
+          <li title="Custom-trained ChatGPT: 23 people (24.7%)"><span class="lab">ChatGPT (my custom version)</span><span class="track"><span class="fill" style="width:24.7%;display:block"></span><span class="val" style="left:24.7%">23 · 25%</span></span></li>
+          <li title="Physicians: 18 people (19.4%)"><span class="lab">Physicians</span><span class="track"><span class="fill" style="width:19.4%;display:block"></span><span class="val" style="left:19.4%">18 · 19%</span></span></li>
+          <li title="No clear preference (ties): 17 people (18.3%)"><span class="lab">No clear preference</span><span class="track"><span class="fill muted" style="width:18.3%;display:block"></span><span class="val" style="left:18.3%">17 · 18%</span></span></li>
+        </ul>
+        <p class="src">"No clear preference" means two or all three sources tied on total rank: 10 people ranked all three equally, 5 tied standard ChatGPT with the physicians, 2 tied the two ChatGPT versions.</p>
+      </figure>
+
+      <p class="pull rev">People said they trust doctors. Blind, they picked the chatbot.<span>58% named a doctor as their preferred source; 19% preferred the doctors' answers</span></p>
+
+      <p><b>My custom version didn't beat plain ChatGPT.</b> All the work on tone and plain language didn't move many people. The standard model was already doing well, which suggests heavy customisation may not be needed before using it for patient information, though a vetted, regularly updated custom model is still one way to keep answers tied to trusted sources.</p>
+      <p><b>Age mattered, but the details are shaky.</b> Overall preference was significantly associated with age group (&chi;&sup2;(12) = 21.44, p = 0.044). Standard ChatGPT was the most common favourite among 18 to 40 year olds (13 of 37) and 40 to 60 year olds (17 of 39), though the 40 to 60 group was also the most likely to prefer the physicians (12 of 39). Only 17 people were over 60, too few to read much into. I found no significant links with experience of lung cancer or with how people usually look for health information.</p>
+
+      <table class="tbl rev">
+        <caption>Overall preference by age group (number of people)</caption>
+        <thead><tr><th>Age</th><th class="n">ChatGPT (standard)</th><th class="n">ChatGPT (custom)</th><th class="n">Physicians</th><th class="n">No clear preference</th><th class="n">Total</th></tr></thead>
+        <tbody>
+          <tr><td>18–40</td><td class="n">13</td><td class="n">9</td><td class="n">4</td><td class="n">11</td><td class="n">37</td></tr>
+          <tr><td>40–60</td><td class="n">17</td><td class="n">8</td><td class="n">12</td><td class="n">2</td><td class="n">39</td></tr>
+          <tr><td>60–70</td><td class="n">2</td><td class="n">2</td><td class="n">2</td><td class="n">3</td><td class="n">9</td></tr>
+          <tr><td>70–80</td><td class="n">2</td><td class="n">4</td><td class="n">0</td><td class="n">0</td><td class="n">6</td></tr>
+          <tr><td>Over 80</td><td class="n">1</td><td class="n">0</td><td class="n">0</td><td class="n">1</td><td class="n">2</td></tr>
+        </tbody>
+      </table>
+
+      <p><b>The experts and the public wanted different things.</b> The answers physicians scored highest were not the ones the public picked most often. Across the seven questions there was no significant relationship between the two, and the trend, if anything, ran the other way. With seven data points that is a hint rather than a finding, but it fits a pattern in the literature: clinicians weight completeness and precision, while patients value clarity, empathy and practicality (Richter et al., 2023), and an approachable tone that speaks to their worries can count for more than technical detail (Guidi and Traversa, 2021).</p>
+
+      <h2 class="rev">How it fits with other studies</h2>
+      <p>Other work points the same way. In gastroenterology, ChatGPT-4 answered patient questions about pancreatic cysts with quality and empathy similar to specialists, and 57% of patients preferred the AI answers (Dang et al., 2024). A panel of health professionals preferred chatbot answers to doctors' answers on a public forum about 79% of the time, rating them higher for quality and empathy (Ayers et al., 2023). But it depends on the topic. Nearly half of ChatGPT-4's answers on Barrett's oesophagus had important gaps or wrong management advice (Gjoka et al., 2024), and it was slightly less accurate than official brochures on glaucoma (Yalla et al., 2024). In my study a physician screened every AI answer before the public saw it, so nothing inaccurate got through. Without that step, there is no guarantee.</p>
+
+      <h2 class="rev">What I'd be careful about</h2>
+      <p>Five physicians is a small panel; a bigger one, with GPs and nurses, might have judged the answers differently. The public sample was not the population that actually has bronchoscopies: over 80% were under 60, most had no direct experience of lung cancer, and everyone was English-speaking and comfortable filling in an online survey. And the set-up was artificial. People read pre-written answers side by side, which is nothing like sitting in a clinic, and anyone who guessed which answer was the doctor's could have let that sway them. I tried to limit that by combining the physicians' answers and capping ChatGPT at 400 words, but it is still a limitation. Human contact may be a comfort in itself when the news is frightening, and a ranking exercise can't measure that.</p>
+
+      <h2 class="rev">What I took from it</h2>
+      <p>ChatGPT can already write a clear, accurate explanation of a procedure most patients have never heard of, and many people prefer reading it to a doctor's version. Used properly, that could take some of the repetitive explaining off clinicians and give them more time for the conversations only they can have. It only works if a clinician checks what goes out, if patients are told plainly that what they are reading came from an AI, and if patients themselves help design the tools. The next step would be a trial with real patients booked for robotic bronchoscopy, randomised to AI-based education or standard care.</p>
+      <p>TODO (Billy): closing line in your own words.</p>
+
+      <section class="refs" aria-labelledby="refs-h">
+        <h2 id="refs-h">References</h2>
+        <ol>
+          <li>Ayers, J.W., Poliak, A., Dredze, M., Leas, E.C., Zhu, Z., Kelley, J.B., Faix, D.J., Goodman, A.M., Longhurst, C.A., Hogarth, M. and Smith, D.M. (2023) Comparing physician and artificial intelligence chatbot responses to patient questions posted to a public social media forum. <i>JAMA Internal Medicine</i>, 183 (6), pp. 589–596. <a href="https://doi.org/10.1001/jamainternmed.2023.1838">Link</a></li>
+          <li>Brajer-Luftmann, B., Mardas, M., Stelmach-Mardas, M., Lojko, D., Batura-Gabryel, H. and Piorunek, T. (2021) Association between anxiety, depressive symptoms, and quality of life in patients undergoing diagnostic flexible video bronchoscopy. <i>International Journal of Environmental Research and Public Health</i>, 18 (19), p. 10374. <a href="https://doi.org/10.3390/ijerph181910374">Link</a></li>
+          <li>Bray, F., Laversanne, M., Sung, H., Ferlay, J., Siegel, R.L., Soerjomataram, I. and Jemal, A. (2024) Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. <i>CA: A Cancer Journal for Clinicians</i>, 74 (3), pp. 229–263. <a href="https://doi.org/10.3322/caac.21834">Link</a></li>
+          <li>Dang, F., Banerjee, S., Lin, A.L., McCracken, T., Kwon, J., Tavangar, A., Cheung, D.L., Nguyen, P.H. and Samarasena, J. (2024) S205 Assessing the ability of ChatGPT 4.0 as an educational tool for patients with pancreatic cysts. <i>American Journal of Gastroenterology</i>, 119 (10S), p. S149. <a href="https://doi.org/10.14309/01.ajg.0001029188.05723.74">Link</a></li>
+          <li>Deiana, G., Dettori, M., Arghittu, A., Azara, A., Gabutti, G. and Castiglia, P. (2023) Artificial intelligence and public health: evaluating ChatGPT responses to vaccination myths and misconceptions. <i>Vaccines</i>, 11 (7), p. 1217. <a href="https://doi.org/10.3390/vaccines11071217">Link</a></li>
+          <li>Gjoka, E., Huang, Y., Wang, Y., Cotton, C.C., Shaheen, N. and Eluri, S. (2024) S719 Assessing the accuracy of responses by the language model ChatGPT 4.0 to questions regarding Barrett's esophagus. <i>American Journal of Gastroenterology</i>, 119 (10S), p. S497. <a href="https://doi.org/10.14309/01.ajg.0001032244.37787.96">Link</a></li>
+          <li>Guidi, C. and Traversa, C. (2021) Empathy in patient care: from "clinical empathy" to "empathic concern". <i>Medicine, Health Care and Philosophy</i>, 24 (4), pp. 573–585. <a href="https://doi.org/10.1007/s11019-021-10033-4">Link</a></li>
+          <li>Ho, E., Hedstrom, G. and Murgu, S. (2023) Robotic bronchoscopy in diagnosing lung cancer: the evidence, tips and tricks: a clinical practice review. <i>Annals of Translational Medicine</i>, 11 (10), p. 359. <a href="https://doi.org/10.21037/atm-22-3078">Link</a></li>
+          <li>Jayakumar, P., Moore, M.G., Furlough, K.A., Uhler, L.M., Andrawis, J.P., Koenig, K.M., Aksan, N., Rathouz, P.J. and Bozic, K.J. (2021) Comparison of an artificial intelligence–enabled patient decision aid vs educational material on decision quality, shared decision-making, patient experience, and functional outcomes in adults with knee osteoarthritis: a randomized clinical trial. <i>JAMA Network Open</i>, 4 (2), p. e2037107. <a href="https://doi.org/10.1001/jamanetworkopen.2020.37107">Link</a></li>
+          <li>Johnson, S.B., King, A.J., Warner, E.L., Aneja, S., Kann, B.H. and Bylund, C.L. (2023) Using ChatGPT to evaluate cancer myths and misconceptions: artificial intelligence and cancer information. <i>JNCI Cancer Spectrum</i>, 7 (2), p. pkad015. <a href="https://doi.org/10.1093/jncics/pkad015">Link</a></li>
+          <li>Mazzone, P.J. and Lam, L. (2022) Evaluating the patient with a pulmonary nodule: a review. <i>JAMA</i>, 327 (3), p. 264. <a href="https://doi.org/10.1001/jama.2021.24287">Link</a></li>
+          <li>Moy, S., Irannejad, M., Manning, S.J., Farahani, M., Ahmed, Y., Gao, E., Prabhune, R., Lorenz, S., Mirza, R. and Klinger, C. (2024) Patient perspectives on the use of artificial intelligence in health care: a scoping review. <i>Journal of Patient-Centered Research and Reviews</i>, 11 (1), pp. 51–62. <a href="https://doi.org/10.17294/2330-0698.2029">Link</a></li>
+          <li>NICE (2022) <i>EarlyCDT Lung for assessing risk of lung cancer in solid lung nodules (DG46), section 2: the diagnostic tests</i>. National Institute for Health and Care Excellence. <a href="https://www.nice.org.uk/guidance/dg46/chapter/2-The-diagnostic-tests">Link</a></li>
+          <li>O'Dowd, E.L. and Baldwin, D.R. (2023) Lung nodules: sorting the wheat from the chaff. <i>The British Journal of Radiology</i>, 96 (1142), p. 20220963. <a href="https://doi.org/10.1259/bjr.20220963">Link</a></li>
+          <li>Richter, R., Jansen, J., Bongaerts, I., Damman, O., Rademakers, J. and van der Weijden, T. (2023) Communication of benefits and harms in shared decision making with patients with limited health literacy: a systematic review of risk communication strategies. <i>Patient Education and Counseling</i>, 116, p. 107944. <a href="https://doi.org/10.1016/j.pec.2023.107944">Link</a></li>
+          <li>Schmid-Bindert, G., Vogel-Claussen, J., Gütz, S., Fink, J., Hoffmann, H., Eichhorn, M.E. and Herth, F.J.F. (2022) Incidental pulmonary nodules: what do we know in 2022. <i>Respiration</i>, 101 (11), pp. 1024–1034. <a href="https://doi.org/10.1159/000526818">Link</a></li>
+          <li>Yalla, G.R., Hyman, N., Hock, L.E., Zhang, Q., Shukla, A.G. and Kolomeyer, N.N. (2024) Performance of artificial intelligence chatbots on glaucoma questions adapted from patient brochures. <i>Cureus</i>. <a href="https://doi.org/10.7759/cureus.56766">Link</a></li>
+        </ol>
+        <p>Web source accessed 23 April 2025. The full reference list from the submitted dissertation, kept as it was.</p>
+      </section>
+      <p class="note">This is a public version of my dissertation for the BSc in Applied Medical Sciences at University College London (module MEDC0019, submitted May 2025), supervised by Dr Monica Mullin. Survey participants and physician raters are anonymous and are not identified here. Nothing on this page is medical advice: if you have a lung nodule or are waiting for a procedure, talk to your own care team.</p>
+    </div>
+    <a class="btn" href="../writing.html">More writing</a>
+  </div>
+</article>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p><a href="../index.html">Billy Hall</a> · Science and health communication</p>
+    <p>Find me on <a href="https://www.linkedin.com/in/billy-hall-6706922b1/">LinkedIn</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const bar=document.querySelector('.prog');
+  const body=document.querySelector('.body');
+  const words=body?Array.from(body.querySelectorAll(':scope>p,:scope>h2')).map(e=>e.textContent).join(' ').trim().split(/\s+/).length:0;
+  const rt=document.getElementById('rt'); if(rt&&words) rt.textContent=Math.max(1,Math.round(words/230))+' min read';
+  const upd=()=>{const h=document.documentElement;const max=h.scrollHeight-h.clientHeight;bar.style.transform=`scaleX(${max>0?Math.min(1,h.scrollTop/max):0})`;};
+  addEventListener('scroll',upd,{passive:true}); upd();
+}
+{
+  const r=document.querySelectorAll('.rev');
+  if(matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
+    r.forEach(el=>io.observe(el));
+  } else { r.forEach(el=>el.classList.add('in')); }
+}
+</script>
+</body>
+</html>
