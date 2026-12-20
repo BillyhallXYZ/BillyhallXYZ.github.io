@@ -370,3 +370,7 @@ a.book-a:hover .book-in b,a.book-a:focus-visible .book-in b{color:var(--redink)}
 @media(max-width:700px){.body table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
 .body>p.nodrop::first-letter{all:unset}
 @media(max-width:560px){.nav{gap:2px 12px;padding-top:10px;padding-bottom:4px}.nav ul{flex-wrap:nowrap;overflow-x:auto;gap:0 13px;width:100%;scrollbar-width:none}.nav ul::-webkit-scrollbar{display:none}.nav ul a{font-size:14.5px;white-space:nowrap;padding:8px 0}}
+/* Skip link: hidden until keyboard focus */
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--red);color:#fff;padding:10px 14px;font-weight:600;text-decoration:none;transition:top .15s}
+.skip:focus{top:12px}
+main:focus{outline:none}
