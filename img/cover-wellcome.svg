@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-labelledby="t d">
+<title id="t">An opened display case</title>
+<desc id="d">A dark museum gallery. A glass display case has had its lid lifted off, and out of it rises a bright patterned hospital bed. Behind it, shelves of old apothecary jars sit in shadow.</desc>
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140f24"/><stop offset=".62" stop-color="#2c2050"/><stop offset="1" stop-color="#0d0a18"/></linearGradient>
+  <radialGradient id="spot" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#fff6d8" stop-opacity=".6"/><stop offset=".75" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe9ff" stop-opacity=".28"/><stop offset=".5" stop-color="#cfe9ff" stop-opacity=".05"/><stop offset="1" stop-color="#cfe9ff" stop-opacity=".2"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#f3d34a"/><circle cx="11" cy="11" r="5" fill="#e8467c"/><circle cx="11" cy="11" r="2" fill="#2a9df4"/></pattern>
+  <pattern id="zig" width="28" height="14" patternUnits="userSpaceOnUse"><rect width="28" height="14" fill="#5b3df5"/><path d="M0,12 L7,3 L14,12 L21,3 L28,12" fill="none" stroke="#7ee0c3" stroke-width="3"/></pattern>
+</defs>
+<rect width="600" height="800" fill="url(#wall)"/>
+<!-- shadowed shelves of old jars -->
+<g opacity=".38">
+  <rect x="30" y="150" width="540" height="6" fill="#4d3c80"/><rect x="30" y="250" width="540" height="6" fill="#4d3c80"/>
+  <g fill="#7a5a3a" stroke="#c8a165" stroke-width="2">
+    <path d="M50,150 v-40 q0,-8 8,-9 h16 q8,1 8,9 v40z"/><path d="M100,150 v-56 q0,-10 10,-11 h12 q10,1 10,11 v56z"/>
+    <path d="M150,150 a22,22 0 0 1 44,0z"/><path d="M400,150 v-46 q0,-9 9,-10 h18 q9,1 9,10 v46z"/>
+    <path d="M455,150 v-30 h40 v30z"/><path d="M510,150 v-60 q0,-10 10,-11 h12 q10,1 10,11 v60z"/>
+    <path d="M60,250 v-34 h34 v34z"/><path d="M115,250 a20,20 0 0 1 40,0z"/><path d="M430,250 v-50 q0,-9 9,-10 h14 q9,1 9,10 v50z"/><path d="M485,250 v-38 q0,-8 8,-9 h20 q8,1 8,9 v38z"/>
+  </g>
+</g>
+<!-- spotlight -->
+<polygon points="250,0 350,0 520,640 80,640" fill="url(#spot)"/>
+<!-- floor -->
+<rect y="600" width="600" height="200" fill="#0d0a18"/>
+<ellipse cx="300" cy="612" rx="240" ry="20" fill="#fff6d8" opacity=".08"/>
+<!-- plinth -->
+<rect x="140" y="470" width="320" height="140" fill="#24193f" stroke="#4d3c80" stroke-width="3"/>
+<rect x="160" y="490" width="280" height="10" fill="#4d3c80" opacity=".6"/>
+<!-- the bed rising out of the case -->
+<g>
+  <rect x="170" y="300" width="18" height="170" rx="4" fill="#e8467c"/>
+  <rect x="412" y="340" width="18" height="130" rx="4" fill="#e8467c"/>
+  <circle cx="179" cy="296" r="13" fill="#f3d34a"/><circle cx="421" cy="336" r="13" fill="#f3d34a"/>
+  <rect x="180" y="392" width="242" height="46" rx="10" fill="url(#zig)" stroke="#fff" stroke-width="3"/>
+  <path d="M196,394 q10,-44 64,-44 h20 q20,0 20,22 v22z" fill="#fff" stroke="#1b1430" stroke-width="3"/>
+  <rect x="270" y="360" width="146" height="40" rx="10" fill="url(#dots)" stroke="#fff" stroke-width="3"/>
+  <rect x="176" y="438" width="250" height="14" rx="4" fill="#2a9df4"/>
+  <circle cx="200" cy="462" r="9" fill="#1b1430" stroke="#fff" stroke-width="3"/><circle cx="402" cy="462" r="9" fill="#1b1430" stroke="#fff" stroke-width="3"/>
+  <!-- confetti of colour spilling out -->
+  <g opacity=".9"><circle cx="470" cy="300" r="7" fill="#f3d34a"/><circle cx="130" cy="330" r="6" fill="#7ee0c3"/><rect x="455" y="390" width="12" height="12" fill="#e8467c" transform="rotate(20 461 396)"/><circle cx="515" cy="350" r="4" fill="#2a9df4"/><rect x="105" y="410" width="10" height="10" fill="#f3d34a" transform="rotate(-15 110 415)"/><circle cx="90" cy="280" r="4" fill="#e8467c"/></g>
+</g>
+<!-- the glass case, open: base walls only -->
+<path d="M150,470 V420 M450,470 V420" stroke="#cfe9ff" stroke-opacity=".5" stroke-width="3"/>
+<rect x="150" y="420" width="300" height="50" fill="url(#glass)"/>
+<!-- lifted lid, tilted -->
+<g transform="rotate(-14 480 170)">
+  <rect x="340" y="140" width="240" height="70" fill="url(#glass)" stroke="#cfe9ff" stroke-opacity=".6" stroke-width="3"/>
+  <line x1="360" y1="150" x2="390" y2="200" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+</g>
+</svg>
