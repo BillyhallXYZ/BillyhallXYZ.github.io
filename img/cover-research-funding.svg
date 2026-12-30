@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-labelledby="t d">
+<title id="t">A flask of coins with a cut line</title>
+<desc id="d">A large laboratory flask filled with stacked coins, a seedling growing out of its neck. A dashed line marked minus forty per cent runs across the flask, with a pair of scissors about to cut along it.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#1f6f50"/><stop offset=".65" stop-color="#0f4734"/><stop offset="1" stop-color="#07261b"/></linearGradient>
+  <clipPath id="flask"><path d="M262,120 h76 v120 l120 230 a40,40 0 0 1 -36,58 h-244 a40,40 0 0 1 -36,-58 l120,-230 z"/></clipPath>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40,0 H0 V40" fill="none" stroke="#fff" stroke-opacity=".05" stroke-width="2"/></pattern>
+</defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<rect width="600" height="800" fill="url(#grid)"/>
+<g transform="translate(0,56)">
+<!-- seedling -->
+<path d="M300,124 C300,90 300,70 298,46" stroke="#7ee0c3" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M298,66 c-30,-6 -48,-26 -50,-48 c26,2 46,18 50,48z" fill="#7ee0c3"/>
+<path d="M300,82 c26,-10 48,-6 62,10 c-22,14 -46,10 -62,-10z" fill="#b8f2df"/>
+<!-- flask contents: coin stacks -->
+<g clip-path="url(#flask)">
+  <rect x="100" y="100" width="400" height="420" fill="#0a2f22"/>
+  <g fill="#f3c74a" stroke="#9a7414" stroke-width="3">
+    <g id="stack">
+      <rect x="0" y="0" width="70" height="18" rx="9"/><rect x="0" y="18" width="70" height="18" rx="9"/><rect x="0" y="36" width="70" height="18" rx="9"/><rect x="0" y="54" width="70" height="18" rx="9"/><rect x="0" y="72" width="70" height="18" rx="9"/><rect x="0" y="90" width="70" height="18" rx="9"/><rect x="0" y="108" width="70" height="18" rx="9"/><rect x="0" y="126" width="70" height="18" rx="9"/><rect x="0" y="144" width="70" height="18" rx="9"/><rect x="0" y="162" width="70" height="18" rx="9"/><rect x="0" y="180" width="70" height="18" rx="9"/><rect x="0" y="198" width="70" height="18" rx="9"/>
+    </g>
+  </g>
+  <g fill="#f3c74a" stroke="#9a7414" stroke-width="3">
+    <use href="#stack" x="150" y="310"/><use href="#stack" x="222" y="274"/><use href="#stack" x="294" y="292"/><use href="#stack" x="366" y="328"/><use href="#stack" x="186" y="400"/><use href="#stack" x="330" y="400"/><use href="#stack" x="258" y="238"/>
+  </g>
+  <!-- the part below the cut fades -->
+</g>
+<!-- flask outline -->
+<path d="M262,120 h76 v120 l120 230 a40,40 0 0 1 -36,58 h-244 a40,40 0 0 1 -36,-58 l120,-230 z" fill="none" stroke="#e9fff6" stroke-width="7" stroke-linejoin="round"/>
+<rect x="250" y="108" width="100" height="16" rx="6" fill="#e9fff6"/>
+<path d="M226,300 l-28,54" stroke="#fff" stroke-opacity=".35" stroke-width="8" stroke-linecap="round"/>
+<!-- cut line -->
+<line x1="40" y1="372" x2="560" y2="372" stroke="#ffffff" stroke-width="4" stroke-dasharray="16 12"/>
+<g transform="translate(470,372)">
+  <rect x="-40" y="-62" width="96" height="36" rx="18" fill="#5b3df5"/>
+  <text x="8" y="-37" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="22" fill="#fff">&#8722;40%</text>
+</g>
+<!-- scissors -->
+<g transform="translate(92,372) rotate(0)">
+  <circle cx="-34" cy="-20" r="16" fill="none" stroke="#e9fff6" stroke-width="7"/>
+  <circle cx="-34" cy="20" r="16" fill="none" stroke="#e9fff6" stroke-width="7"/>
+  <path d="M-22,-10 L46,6" stroke="#e9fff6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M-22,10 L46,-6" stroke="#e9fff6" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="4" cy="0" r="4" fill="#0f4734"/>
+</g>
+</g>
+</svg>
