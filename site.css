@@ -201,6 +201,10 @@ html{scroll-behavior:smooth}
 .fsl{overflow:hidden;margin-top:8px}
 .ftrack{display:flex;will-change:transform}
 .fs{flex:0 0 100%;min-width:0;display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+/* keep the next slide's spine from showing at the right edge */
+.fs>.fcover{margin-left:3px}
+.fs .fcover .cv-in b.cv-long{font-size:23px}
+@media (max-width:760px){.fs .fcover .cv-in b.cv-long{font-size:18px}}
 .fcover{position:relative;display:block;aspect-ratio:3/4;max-height:380px;border-radius:3px 6px 6px 3px;overflow:hidden;background:var(--c);color:#fff;box-shadow:inset 5px 0 0 rgba(255,255,255,.15),inset -2px 0 0 rgba(0,0,0,.2),6px 10px 24px rgba(0,0,0,.3);text-decoration:none}
 .fcover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% center}
 .cv-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:20px 18px 18px 24px;z-index:2}
