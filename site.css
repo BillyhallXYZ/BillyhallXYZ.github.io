@@ -382,3 +382,14 @@ main:focus{outline:none}
 .cv-art img{object-position:center}
 .cv-art .cv-in{justify-content:flex-end;gap:10px;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 16%,rgba(0,0,0,0) 60%,rgba(8,6,20,.75))}
 .cv-art .cv-in i{margin-bottom:auto}
+
+/* about page */
+.about-page .split{align-items:start}
+.about-page h1+.about-lead{margin:18px 0 22px;font:600 clamp(21px,2.6vw,28px)/1.35 "Source Serif 4",Georgia,serif;max-width:26em}
+.about-page h2{margin:34px 0 10px;font-size:clamp(24px,3vw,32px)}
+.about-page .split p{max-width:38em}
+.about-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.about-side .me-pic:first-child{margin-top:0}
+.about-side .facts{margin:26px 0}
+.about-cta .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);padding:11px 18px}
+.about-cta .btn.ghost:hover,.about-cta .btn.ghost:focus-visible{background:var(--ink);color:var(--paper,Canvas)}
