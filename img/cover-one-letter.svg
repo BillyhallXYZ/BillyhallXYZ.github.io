@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-labelledby="t d">
+<title id="t">One changed letter</title>
+<desc id="d">Rows of the DNA letters from the HBB gene in pale red, with a single letter T picked out in a yellow circle. Below, round red blood cells drift past, and one is bent into a crescent.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#c22a3a"/><stop offset=".6" stop-color="#7c1220"/><stop offset="1" stop-color="#2a050a"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#bg)"/>
+<g font-family="Inter,Arial,sans-serif" font-weight="700" font-size="52" fill="#ffd9d9" fill-opacity=".42" text-anchor="middle">
+<text x="75" y="190">A</text>
+<text x="165" y="190">T</text>
+<text x="255" y="190">G</text>
+<text x="345" y="190">G</text>
+<text x="435" y="190">T</text>
+<text x="525" y="190">G</text>
+<text x="75" y="266">C</text>
+<text x="165" y="266">A</text>
+<text x="255" y="266">T</text>
+<text x="345" y="266">C</text>
+<text x="435" y="266">T</text>
+<text x="525" y="266">G</text>
+<text x="75" y="342">A</text>
+<text x="165" y="342">C</text>
+<text x="255" y="342">T</text>
+<text x="345" y="342">C</text>
+<text x="435" y="342">C</text>
+<text x="525" y="342">T</text>
+<text x="75" y="418">G</text>
+<text x="255" y="418">G</text>
+<text x="345" y="418">G</text>
+<text x="435" y="418">A</text>
+<text x="525" y="418">G</text>
+</g>
+<circle cx="165" cy="400" r="42" fill="#ffd23f"/><text x="165" y="419" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="54" fill="#5a0b16" text-anchor="middle">T</text>
+<g fill="#ff6b6b"><ellipse cx="110" cy="540" rx="52" ry="46"/><ellipse cx="250" cy="512" rx="46" ry="42"/><ellipse cx="505" cy="520" rx="54" ry="48"/></g>
+<g fill="#c22a3a" fill-opacity=".75"><ellipse cx="110" cy="540" rx="22" ry="18"/><ellipse cx="250" cy="512" rx="19" ry="16"/><ellipse cx="505" cy="520" rx="23" ry="19"/></g>
+<path d="M318,560 C350,480 430,476 452,548 C424,516 360,520 318,560 Z" fill="#ffd23f"/>
+</svg>
