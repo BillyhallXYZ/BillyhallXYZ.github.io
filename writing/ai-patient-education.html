@@ -58,6 +58,12 @@
     .rev{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
     .rev.in{opacity:1;transform:none}
   }
+  .guess{border:1px solid var(--rule);border-top:4px solid var(--acc);padding:20px;margin:0 0 28px;font:16px/1.55 Inter,system-ui,sans-serif}
+  .guess h2{margin:0 0 10px;font-size:clamp(26px,3.4vw,34px)}
+  .guess output{display:block;font:400 44px/1.1 Anton,Impact,sans-serif;color:var(--acc);margin:6px 0}
+  .guess input{width:100%;height:32px;accent-color:var(--acc);margin:4px 0 12px}
+  .guess .btn{border:0;cursor:pointer;font:600 16px/1.2 Inter,system-ui,sans-serif}
+  .guess .say{margin:16px 0 0}
 </style>
 </head>
 <body>
@@ -89,6 +95,14 @@
     </figure>
 
     <div class="body">
+      <div class="guess">
+        <h2>Guess the Number</h2>
+        <label for="gn">84 people ranked answers from doctors and two versions of ChatGPT, without knowing who wrote what. How many liked the doctors' answers best overall?</label>
+        <output id="gv" for="gn">42 of 84</output>
+        <input id="gn" type="range" min="0" max="84" value="42">
+        <button class="btn" id="gb" type="button">Show the Result</button>
+        <p class="say" id="gs" role="status" aria-live="polite"></p>
+      </div>
       <div class="box rev">
         <h3>Abstract</h3>
         <p>Large language models such as ChatGPT are being explored for patient education, but the evidence is still thin. I tested ChatGPT's answers to seven frequently asked questions about pulmonary nodules and robotic bronchoscopy. Five specialist physicians rated the AI answers on accuracy, comprehensiveness, use of jargon, empathy and suitability for patients; every answer passed a preset quality threshold (mean score of 3 or more out of 5), with the highest scores for accuracy and comprehensiveness. In a blinded online survey of 93 members of the public, 84 ranked anonymised answers from three sources: expert physicians, standard ChatGPT, and a version of ChatGPT I customised for patient communication. Standard ChatGPT was most often preferred overall (42%), then the custom model (27%) and the physicians (21%). I found no clear link between how highly the physicians rated an answer and how often the public chose it. AI could support patient education alongside clinicians, with clinical oversight and patients involved in designing the tools.</p>
@@ -221,6 +235,14 @@
   </div>
 </footer>
 
+<script>
+{
+  const n=document.getElementById('gn'),v=document.getElementById('gv'),b=document.getElementById('gb'),t=document.getElementById('gs');
+  n.addEventListener('input',()=>{v.textContent=n.value+' of 84';t.textContent='';});
+  b.addEventListener('click',()=>{const d=Math.abs(n.value-18);
+    t.textContent=(d===0?'Exactly right: 18 of 84.':'It was 18 of 84. You were '+d+' away.')+' Another 35 preferred standard ChatGPT, 23 preferred my custom version and 8 had no clear favourite.';});
+}
+</script>
 <script>
 {
   const bar=document.querySelector('.prog');
